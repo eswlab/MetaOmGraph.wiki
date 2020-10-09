@@ -1,0 +1,14 @@
+Open a Project
+==============
+
+The first time you work with MOG, MOG welcome dialog will not have an
+\"existing project\" (These will appear later, based on the projects
+that you open).
+
+CLICK on the **\"Open another project\"** icon, and locate a project
+file in your file browser. (see ). Follow the prompts and the MOG main
+window will open.
+
+CURRENT PROJECTS. We have placed large, pre-made projects on the website
+for your use. These include: human, yeast, and Arabidopsis RNA-Seq data
+and metadata; Arabidopsis microarray data and metadata; and more (See ).
