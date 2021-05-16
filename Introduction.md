@@ -17,20 +17,20 @@ Author:
 
 ---
 ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_guide_cover.png)
-**MOG is straightforward to use.** **(Left)** Colleague Dr. Nemi Wurtele
+**MOG is straightforward to use.** *(Left)* Colleague Dr. Nemi Wurtele
 studying the coexpression cluster of the human MUT gene
 (methylmalonyl-CoA mutase (MUT) (EC 5.4.99.2) in RNA-Seq data from
-MCM-deficient patients with an aciduria phenotype. **(Middle)**
+MCM-deficient patients with an aciduria phenotype. *(Middle)*
 Researcher Finn Syrkin-Nikolau tracking the BRK gene. A recent study
 (Mia et al., Science 2019) indicates combination-therapies that target
 activated BRK signaling may have efficacy in treating SMAD4-repressed
-cancers. **(Right)** ISU's DuDu Li, using MOG to investigate copper
+cancers. *(Right)* ISU's DuDu Li, using MOG to investigate copper
 toxicosis in Bedlington terrier purebreds, a genetic disease with a high
 prevalence worldwide that is unique to this breed. The gene is a member
 of the CCC endosomal recycling complex.
 
-Introduction
-============
+## Introduction
+
 ![An overview of MOG's modules. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_flowchart.png)
 MetaOmGraph (**MOG**) is user-centered software written in Java to
 interactively explore and visualize large datasets. MOG can handle big
@@ -49,8 +49,7 @@ platform, enabling use of the full range of R's statistical and
 visualization capabilities for smaller-data analysis.
 
 
-How to use this guide
----------------------
+## How to use this guide
 
 MOG is an interactive software with lots of functionality and a fairly
 simple and intuitive GUI. First-time users are encouraged to read the section,
@@ -60,19 +59,16 @@ large projects for particular organisms (*A thaliana*, human, yeast,
 maize) for you to use. If you'd like to create your own MOG projects,
 check out the section.
 
-Citation
---------
+## Citation
 
 Please cite MOG as: Citation: [Urminder Singh, Manhoi Hur, Karin Dorman, Eve Syrkin Wurtele, MetaOmGraph: a workbench for interactive exploratory data analysis of large expression datasets, Nucleic Acids Research, Volume 48, Issue 4, 28 February 2020, Page e23,](https://academic.oup.com/nar/article/48/4/e23/5709708)
 
-License
--------
+## License
 
 This work is licensed under the [MIT
 license](https://github.com/urmi-21/MetaOmGraph/blob/master/LICENSE).
 
-Glossary
-========
+## Glossary
 
 **Feature**
 : The item being examined. In this guidebook we use
