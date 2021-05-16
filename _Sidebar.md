@@ -37,13 +37,13 @@
 
 # 2. The BASICS
 
- [2.1 System Requirements](../wiki/Basics#2.1-System-Requirements)
+ [2.1 System Requirements](../wiki/Basics#21-System-Requirements)
 
- [2.2 Download MOG](../wiki/Basics#2.2-Download-MOG)
+ [2.2 Download MOG](../wiki/Basics#22-Download-MOG)
 
- [2.3 Download a pre-compiled project](../wiki/Basics#2.3-Download-a-pre-compiled-project)
+ [2.3 Download a pre-compiled project](../wiki/Basics#23-Download-a-pre-compiled-project)
 
- [2.4 Start MetaOmGraph](../wiki/Basics#2.4-Start-MetaOmGraph)
+ [2.4 Start MetaOmGraph](../wiki/Basics#24-Start-MetaOmGraph)
 
 
  # 3. Project
