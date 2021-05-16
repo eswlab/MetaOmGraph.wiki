@@ -48,9 +48,9 @@
 
  # 3. Project
 
- [3.1 Open a project]()
+ [3.1 Open a project](../wiki/Project#31-Open-a-project)
 
- [3.2 Create a project]()
+ [3.2 Create a project](../wiki/Project#32-Create-a-project)
 
   
 # 4. The Main MOG GUI	
