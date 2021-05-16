@@ -3,7 +3,7 @@
 
 [2. THE BASICS: Downloading and Using MOG](Basics)	
 
-[3. Project](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Open-a-Project#open-a-project)
+[3. Project](Project)
 
 [4. The Main MOG GUI](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-main-mog-gui-window-to-data-analysis)
 

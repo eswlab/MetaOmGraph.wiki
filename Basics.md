@@ -25,8 +25,7 @@ MOG’s source code is available at https://github.com/urmi-21/MetaOmGraph/.
 MOG from (http://metnetweb.gdcb.iastate.edu/MetNet_MetaOmGraph.htm), there are many pre-compiled MOG
 projects to choose from. These are vetted projects, most containing public transcriptomics data of thousands of samples
 of RNA-Seq (from NCBI-SRA) or Affymetrix, and their metadata. Because we download existing metadata, it is only
-as accurate and comprehensive as what the researchers entered when they submitted it. http://metnetweb.gdcb.
-iastate.edu/MetNet_MetaOmGraph.htm and download it. **Keep each of the three project files (the .mog file, the
+as accurate and comprehensive as what the researchers entered when they submitted it. http://metnetweb.gdcb.iastate.edu/MetNet_MetaOmGraph.htm and download it. **Keep each of the three project files (the .mog file, the
 metadata file, and the data file) in the same directory** (It is OK to add other files to the folder).
 
 
