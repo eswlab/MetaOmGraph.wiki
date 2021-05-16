@@ -5,7 +5,7 @@
 
 [3. Project](Project)
 
-[4. The Main MOG GUI](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-main-mog-gui-window-to-data-analysis)
+[4. The Main MOG GUI](Main-MOG-GUI)
 
 [5. Sort, subset, transform, analyze, and reorder the Data](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#sort-subset-transform-analyze-and-reorder-the-data)
 
@@ -55,8 +55,9 @@
   
 # 4. The Main MOG GUI	
 
- [4.1  Save a current project](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#save-a-current-projectSave)
- [4.2  Open an existing project](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#open-an-existing-project)
+ [4.1  Save a current project](../wiki/Main-MOG-GUI#41-Save-a-current-project)
+
+ [4.2  Open an existing project](../wiki/Main-MOG-GUI#42-Open-an-existing-project)
 
 
 # 5. Sort, Subset, transform, analyze, and reorder the Data
