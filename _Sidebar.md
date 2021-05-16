@@ -24,26 +24,26 @@
 
 # 1. Introduction
 
- [1.1 Introduction](Introduction.md#Introduction)
+ [1.1 Introduction](../Introduction.md#Introduction)
 
- [1.2 How to use this guide](Introduction.md#How-to-use-this-guide)
+ [1.2 How to use this guide](../Introduction.md#How-to-use-this-guide)
 
- [1.3 Citation](Introduction.md#Citation)
+ [1.3 Citation](../Introduction.md#Citation)
 
- [1.4 License](Introduction.md#License)
+ [1.4 License](../Introduction.md#License)
 
- [1.5 Glossary](Introduction.md#Glossary)
+ [1.5 Glossary](../Introduction.md#Glossary)
 
 
 # 2. The BASICS
 
- [2.1 System Requirements](Basics#System-Requirements)
+ [2.1 System Requirements](../Basics#System-Requirements)
 
- [2.2 Download MOG](Basics#Download)
+ [2.2 Download MOG](../Basics#Download)
 
- [2.3 Download a pre-compiled project](Basics#Download-a-pre-compiled-project)
+ [2.3 Download a pre-compiled project](../Basics#Download-a-pre-compiled-project)
 
- [2.4 Start MetaOmGraph](Basics#Start-MetaOmGraph)
+ [2.4 Start MetaOmGraph](../Basics#Start-MetaOmGraph)
 
 
  # 3. Project
