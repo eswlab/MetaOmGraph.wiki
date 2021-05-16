@@ -1,6 +1,4 @@
----
-author: Sumanth
----
+[//]: # (author: Sumanth)
 
 # 2 The Basics: Downloading and Using MOG
 
