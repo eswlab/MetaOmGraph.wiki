@@ -32,6 +32,7 @@ For permutation (Algorithm 1) the user can select blocks to permute the data, su
 
 ![](../wiki/Images/corrMat.png)
 Figure 12: Selecting Pearson correlation matrix
+
 Pairwise matrices of correlations of each feature to each other feature serve as the basis for clustering. This has been implemented for Pearson and Spearman correlations.
 1. To compute Pearson Correlation matrix: Select \"Differential correlation\" option through "Statistical Analysis --> Correlation --> Pearson correlation matrix (see [Figure 12]()).
 2. To compute Pearson Correlation matrix: Select "Differential correlation" option through "Statistical Analysis --> Correlation --> Spearman correlation matrix.
@@ -42,6 +43,7 @@ Pairwise matrices of correlations of each feature to each other feature serve as
 
 ![](../wiki/Images/diffCorr.png)
 Figure 13 Selecting differential correlation.
+
 MOG can test whether features are differentially correlated between two groups using the Fisher transformation method. Differential correlations means that the patterns of coexpression in a group of samples differ from that in a different group of samples. Features with differential correlation may reveal changes in biological interactions under different sets of conditions.
 To compute differential correlation for a given feature under between two groups of samples:
 1. Select \"Differential correlation\" option through "Statistical Analysis --> Correlation --> Differential correlation --> New Differential Correlation (see [Figure 13]()).
