@@ -9,7 +9,7 @@
 
 [5. Sort, subset, transform, analyze, and reorder the Data](Sort_Subset_Transform_Analyze_Reorder)
 
-[6. Coexpression Analysis](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Coexpression-Analysis#coexpression-analysis)
+[6. Coexpression Analysis](Coexpression-Analysis)
 
 [7. Visualizations](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#visualizations)
 
@@ -73,11 +73,11 @@
 
 # 6. Coexpression Analysis
 
- [6.1 Correlation Between Features]()
+ [6.1 Correlation Between Features](../wiki/Coexpression-Analysis#61-Correlation-Between-Features)
 
- [6.2 Correlation Matrices]()
+ [6.2 Correlation Matrices](../wiki/Coexpression-Analysis#62-Correlation-Matrices)
 
- [6.3 Correlation Betweeen Samples]()
+ [6.3 Correlation Betweeen Samples](../wiki/Coexpression-Analysis/63-Correlation-Between-Samples)
 
 
 # 7. Visualization 
