@@ -7,7 +7,7 @@
 
 [4. The Main MOG GUI](Main-MOG-GUI)
 
-[5. Sort, subset, transform, analyze, and reorder the Data](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#sort-subset-transform-analyze-and-reorder-the-data)
+[5. Sort, subset, transform, analyze, and reorder the Data](Sort_Subset_Transform_Analyze_Reorder)
 
 [6. Coexpression Analysis](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Coexpression-Analysis#coexpression-analysis)
 
@@ -55,20 +55,20 @@
   
 # 4. The Main MOG GUI	
 
- [4.1  Save a current project](../wiki/Main-MOG-GUI#41-Save-a-current-project)
+ [4.1 Save a current project](../wiki/Main-MOG-GUI#41-Save-a-current-project)
 
- [4.2  Open an existing project](../wiki/Main-MOG-GUI#42-Open-an-existing-project)
+ [4.2 Open an existing project](../wiki/Main-MOG-GUI#42-Open-an-existing-project)
 
 
 # 5. Sort, Subset, transform, analyze, and reorder the Data
 
- [5.1  Choosing the Replicate Column]()
+ [5.1 Choosing the Replicate Column](../wiki/Sort_Subset_Transform_Analyze_Reorder#51-Choosing-the-Replicate-Column)
 
- [5.2 Transform Data]()
+ [5.2 Transform Data](../wiki/Sort_Subset_Transform_Analyze_Reorder#52-Transform-Data)
 
- [5.3 Feature Lists]()
+ [5.3 Feature Lists](../wiki/Sort_Subset_Transform_Analyze_Reorder#53-Feature-Lists)
 
- [5.4 Search or Filter Sample MetaData]()
+ [5.4 Search or Filter Sample MetaData](../wiki/Sort_Subset_Transform_Analyze_Reorder#54-Search-or-Filter-Sample-MetaData)
 
 
 # 6. Coexpression Analysis
