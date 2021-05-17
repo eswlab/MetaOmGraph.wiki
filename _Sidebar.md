@@ -3,7 +3,7 @@
 
 [2. THE BASICS: Downloading and Using MOG](Basics)	
 
-[3. Project](Project)
+[3. Open a Project](Project)
 
 [4. The Main MOG GUI](Main-MOG-GUI)
 
