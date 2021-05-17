@@ -13,7 +13,7 @@
 
 [7. Visualizations](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#visualizations)
 
-[8. Differential Expression Analysis](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-analysis)
+[8. Differential Expression Analysis](Differential-Expression-Analysis)
 
 [9. Interface to R](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Interface-to-R#interface-to-r)
 
@@ -99,9 +99,9 @@
 
 # 8. Differential Expression Analysis
 
- [8.1 Differential Expression Analysis Window]()
+ [8.1 Differential Expression Analysis Window](../wiki/Differential-Expression-Analysis#81-differential-expression-analysis-window)
 
- [8.2 Differential Expression Results Window]()
+ [8.2 Differential Expression Results Window](../wiki/Differential-Expression-Analysis#82-differential-expression-results-window)
  
 
 # 9. Interface to R
