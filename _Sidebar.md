@@ -15,7 +15,7 @@
 
 [8. Differential Expression Analysis](Differential-Expression-Analysis)
 
-[9. Interface to R](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Interface-to-R#interface-to-r)
+[9. Interface to R](Interface-to-R)
 
 [10. Change Project Properties and MOG Properties](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Change-Project-Properties-and-MOG-Properties) 
 
@@ -106,14 +106,14 @@
 
 # 9. Interface to R
 
- [10.1 R script Format]()
+ [9.1 R script Format](../wiki/Interface-to-R#91-r-script-format)
 
 
 # 10. Change Project Properties and MOG Properties
 
- [11.1 Projects Properties]()
+ [10.1 Projects Properties]()
 
- [11.2 MOG properties]()
+ [10.2 MOG properties]()
 
 
 # 11. Reproducibility
