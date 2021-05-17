@@ -17,7 +17,7 @@
 
 [9. Interface to R](Interface-to-R)
 
-[10. Change Project Properties and MOG Properties](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Change-Project-Properties-and-MOG-Properties) 
+[10. Change Project Properties and MOG Properties](Change-Project-Properties-and-MOG-Properties) 
 
 [11. Reproducibility](https://github.com/zoomzoombloom/MetaOmGraph/wiki/12.-reproducibility)
 
@@ -109,11 +109,11 @@
  [9.1 R script Format](../wiki/Interface-to-R#91-r-script-format)
 
 
-# 10. Change Project Properties and MOG Properties
+# 11. Change Project Properties and MOG Properties
 
- [10.1 Projects Properties]()
+ [11.1 Projects Properties](../wiki/Change-Project-Properties-and-MOG-Properties#111-project-properties)
 
- [10.2 MOG properties]()
+ [11.2 MOG properties](../wiki/Change-Project-Properties-and-MOG-Properties#112-mog-properties)
 
 
 # 11. Reproducibility
