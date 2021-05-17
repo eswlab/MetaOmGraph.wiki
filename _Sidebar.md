@@ -77,7 +77,7 @@
 
  [6.2 Correlation Matrices](../wiki/Coexpression-Analysis#62-Correlation-Matrices)
 
- [6.3 Correlation Betweeen Samples](../wiki/Coexpression-Analysis/63-Correlation-Between-Samples)
+ [6.3 Correlation Betweeen Samples](../wiki/Coexpression-Analysis#63-correlation-between-samples)
 
 
 # 7. Visualization 
