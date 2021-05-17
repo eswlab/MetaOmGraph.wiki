@@ -40,7 +40,7 @@ Pairwise matrices of correlations of each feature to each other feature serve as
 
 ### 6.2.1 Differential Correlation Analysis
 
-![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/diffCorr.png)
+![](../wiki/Images/diffCorr.png)
 Figure 13 Selecting differential correlation.
 MOG can test whether features are differentially correlated between two groups using the Fisher transformation method. Differential correlations means that the patterns of coexpression in a group of samples differ from that in a different group of samples. Features with differential correlation may reveal changes in biological interactions under different sets of conditions.
 To compute differential correlation for a given feature under between two groups of samples:
