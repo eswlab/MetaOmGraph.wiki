@@ -11,15 +11,17 @@
 
 [6. Coexpression Analysis](Coexpression-Analysis)
 
-[7. Visualizations](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#visualizations)
+[7. Visualizations](Visualizations)
 
 [8. Differential Expression Analysis](Differential-Expression-Analysis)
 
-[9. Interface to R](Interface-to-R)
+[9. Create Your Own Projects](Create-Own_Project)
 
-[10. Change Project Properties and MOG Properties](Change-Project-Properties-and-MOG-Properties) 
+[10. Interface to R](Interface-to-R)
 
-[11. Reproducibility](https://github.com/zoomzoombloom/MetaOmGraph/wiki/12.-reproducibility)
+[11. Change Project Properties and MOG Properties](Change-Project-Properties-and-MOG-Properties) 
+
+[12. Reproducibility](https://github.com/zoomzoombloom/MetaOmGraph/wiki/12.-reproducibility)
 
 
 # 1. Introduction
@@ -46,11 +48,9 @@
  [2.4 Start MetaOmGraph](../wiki/Basics#24-Start-MetaOmGraph)
 
 
- # 3. Project
+ # 3. Open a Project
 
  [3.1 Open a project](../wiki/Project#31-Open-a-project)
-
- [3.2 Create a project](../wiki/Project#32-Create-a-project)
 
   
 # 4. The Main MOG GUI	
@@ -104,9 +104,16 @@
  [8.2 Differential Expression Results Window](../wiki/Differential-Expression-Analysis#82-differential-expression-results-window)
  
 
-# 9. Interface to R
+# 9. Create Your Own Projects
 
- [9.1 R script Format](../wiki/Interface-to-R#91-r-script-format)
+ [9.1 Input format](../wiki/Create-Own_Project#91-input-format)
+
+ [9.2 Start a new project](../wiki/Create-Own_Project#92-start-a-new-project)
+
+
+# 10. Interface to R
+
+ [10.1 R script Format](../wiki/Interface-to-R#101-r-script-format)
 
 
 # 11. Change Project Properties and MOG Properties
@@ -116,7 +123,7 @@
  [11.2 MOG properties](../wiki/Change-Project-Properties-and-MOG-Properties#112-mog-properties)
 
 
-# 11. Reproducibility
+# 12. Reproducibility
 
 
 
