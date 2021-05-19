@@ -9,18 +9,14 @@ Line charts allow multiple features to be plotted together across all the sample
 To create a line chart:
 
 
-1. 
-   ![](../wiki/Images/selectlinechart.png)
+1. ![](../wiki/Images/selectlinechart.png)
    Select rows to plot from the ["Feature metadata" pane.](). E.g., to get a set of desired genes do a statistical analysis so genes highly correlated to your gene of interest will be at the top of the chart, make a custom list, or filter based on a characteristic of interest.
-
     **Note**: Selecting too many rows will slow down the performance of MOG for big datasets. E.g., don't try to plot hundreds or thousands of genes at once.
 
-2. 
-   ![]()
+2. ![]()
    CLICK Plot-->Selected Rows-->Line Chart from the menubar at the top of the ["Feature metadata" pane.]() 
 
-3. 
-   ![](../wiki/Images/lineChartDisp.png)
+3. ![](../wiki/Images/lineChartDisp.png)
 
 A new window containing the line chart appears with:
 -   A *display area* containing the line chart plot.
@@ -40,8 +36,9 @@ DOUBLE-CLICK the mouse on a line to open a window to change the color of that ge
 
 ### 7.1.2 Line Chart Toolbar
 The line chart toolbar ([Figure 15]()) lets a user customize, interact with, and export the chart.
+
 ![](../wiki/Images/lctbarpng.png)
-*Figure 14 line Chart Display Area*
+*Figure 15 line Chart Toolbar.*
 
 Toolbar components are:
 1. ![](../wiki/Images/document-properties.png) Set properties: Opens a new dialog box to change chart background color, fonts, and axis labels.
@@ -116,73 +113,45 @@ To create a scatter plot with selected features, perform the following steps:
 3. ![](../wiki/Images/splotDisp.png) A new frame containing the scatter plot is displayed. Each color in the scatter plot compares the values for a different pair of features. In this example, the features are genes. The red dots compare the expression values of gene ATMG00640 (X-axis) and gene ATMG00520 (Y-axis) in each sample. The blue dots compare the values of gene ATMG00640 (X-axis) and gene ATMG00650 (Y-axis). The toolbar of the scatter plot is similar to that of the thus a user can interact with the data and metadata in multiple ways.
 
 
-Box Plot
---------
+## 7.4 Box Plot
 
-A box plot helps understand the distribution of the data. MOG can plot
-multiple box plots side-by-side, for direct comparisons.
+A box plot helps understand the distribution of the data. MOG can plot multiple box plots side-by-side, for direct comparisons.
 
 To create a box plot:
 
-![row selection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelection.png)
+1. ![](../wiki/Images/rowSelection.png) 
+   In the ["Feature metadata" pane.](#The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , select rows to plot the in the chart. **Note** Selecting too many rows may slow down the performance of MOG.
 
-1.  In the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , select rows to plot the in the chart. **Note** Selecting
-    too many rows may slow down the performance of MOG.
+2. ![](../wiki/Images/selectboxplot.png) In the menubar located at the top in the ["Feature metadata" pane.](#The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , CLICK Plot -->Selected Rows -->Box Plot.
 
-2.  In the menubar located at the top in the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , CLICK Plot -->Selected
-    Rows -->Box Plot.
+3. ![](../wiki/Images/boxplotDisp.png) A box plot is displayed in a new frame. The toolbar of box plots is similar to that of line chart.
 
-![selectboxplot](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectboxplot.png)
+## 7.5 Histogram
 
-3.  A box plot is displayed in a new frame. The toolbar of box plots is
-    similar to that of line chart.
-
-![boxplot_display](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/boxplotDisp.png)
-
-Histogram
----------
-
-The histograms visualize the distribution of values in a dataset for
-selected feature(s). MOG can plot histograms for multiple features
-side-by-side, which facilitates a direct comparison.
+The histograms visualize the distribution of values in a dataset for selected feature(s). MOG can plot histograms for multiple features side-by-side, which facilitates a direct comparison.
 
 To create a histogram:
 
-![row selection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelection.png)
+1. ![](../wiki/Images/rowSelection.png) 
+   In the ["Feature metadata" pane.](#The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), select the rows to the plot. **Note** Selecting too many rows may slow down the performance of MOG.
 
-1.  In the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), select the rows to the plot. **Note** Selecting too many rows
-    may slow down the performance of MOG.
+2. ![](../wiki/Images/selecthist.png) 
+   In the menubar at the top in the ["Feature metadata" pane.](#The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), CLICK Plot -->Selected Rows-->Histogram.
 
-2.  In the menubar at the top in the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), CLICK Plot -->Selected Rows-->Histogram.
+3. ![](../wiki/Images/histDisp.png) 
+   A histogram is displayed in a new window. In the histogram shown, four genes were selected for plotting. Each color represents the distribution of a particular gene. Bin size was 100 samples. The green gene has a broader distribution and is more highly expressed. Although four genes are plotted, the values for one gene (pink) are obscured. CLICKing on that particular gene will bring its values to the forefront.
 
-![selecthistogram](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selecthist.png)
+The toolbar of the histogram plot is similar to that of the . The number of bins the data points are grouped in can be changed by CLICKing the button at the bottom of the window.
 
-3.   A histogram is displayed in a new window. In the histogram shown,
-    four genes were selected for plotting. Each color represents the
-    distribution of a particular gene. Bin size was 100 samples. The
-    green gene has a broader distribution and is more highly expressed.
-    Although four genes are plotted, the values for one gene (pink) are
-    obscured. CLICKing on that particular gene will bring its values to
-    the forefront.
 
-The toolbar of the histogram plot is similar to that of the . The number
-of bins the data points are grouped in can be changed by CLICKing the
-button at the bottom of the window.
+## 7.6 Volcano Plot
 
-![display histogram](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/histDisp.png)
 
-Volcano Plot
-------------
+![](../wiki/Images/LIHC_DEG_vplot.png)
+*Figure 18: An example volcano plot generated using MOG*
 
 The volcano plot is a scatterplot that visualizes the statistical
-significance (P-value) that two features are differentially expressed
-(on the Y-axis) versus the fold-change between the two features (on the
-X-axis) (see Figure 18). The user can select which sets of samples to
-compare (e.g., all *leaf* samples versus all *root* samples). Section [Differential Expression Analysis](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-analysis)
-describes how to calculate differential expression (DEA) in MOG .
-
-![An example volcano plot generated using MOG](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/LIHC_DEG_vplot.png)
-*Figure 18: An example volcano plot generated using MOG*
+significance (P-value) that two features are differentially expressed (on the Y-axis) versus the fold-change between the two features (on the X-axis) (see [Figure 18]()). The user can select which sets of samples to compare (e.g., all *leaf* samples versus all *root* samples). Section [Differential Expression Analysis](#Differential-Expression-Analysis#differential-expression-analysis) describes how to calculate differential expression (DEA) in MOG .
 
 Correlation Histogram
 ---------------------
