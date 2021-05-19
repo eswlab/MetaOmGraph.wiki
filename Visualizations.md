@@ -9,15 +9,18 @@ Line charts allow multiple features to be plotted together across all the sample
 To create a line chart:
 
 
-1. ![](../wiki/Images/selectlinechart.png)
+1. 
+   ![](../wiki/Images/selectlinechart.png)
    Select rows to plot from the ["Feature metadata" pane.](). E.g., to get a set of desired genes do a statistical analysis so genes highly correlated to your gene of interest will be at the top of the chart, make a custom list, or filter based on a characteristic of interest.
 
     **Note**: Selecting too many rows will slow down the performance of MOG for big datasets. E.g., don't try to plot hundreds or thousands of genes at once.
 
-2. ![]()
+2. 
+   ![]()
    CLICK Plot-->Selected Rows-->Line Chart from the menubar at the top of the ["Feature metadata" pane.]() 
 
-3. ![](../wiki/Images/lineChartDisp.png)
+3. 
+   ![](../wiki/Images/lineChartDisp.png)
 
 A new window containing the line chart appears with:
 -   A *display area* containing the line chart plot.

@@ -82,19 +82,19 @@
 
 # 7. Visualization 
 
- [7.1 Line Charts]()
+ [7.1 Line Charts](../wiki/Visualizations#71-line-charts)
 
- [7.2 Line Charts with Averaged Replicates]()
+ [7.2 Line Charts with Averaged Replicates](../wiki/Visualizations/#72-Line-Charts-with-Averaged-Replicates)
 
- [7.3 Scatter Plot]()
+ [7.3 Scatter Plot](../wiki/Visualizations/#73-scatter-plot)
 
- [7.4 Box Plot]()
+ [7.4 Box Plot](../wiki/Visualizations/#74-box-plot)
 
- [7.5 Histogram]()
+ [7.5 Histogram](../wiki/Visualizations/#75-histogram)
 
- [7.6 Volcano Plot]()
+ [7.6 Volcano Plot](../wiki/Visualizations/#76-volcano-plot)
 
- [7.7 Correlation Histogram]()
+ [7.7 Correlation Histogram](../wiki/Visualizations/#77-correlation-histogram)
 
 
 # 8. Differential Expression Analysis
