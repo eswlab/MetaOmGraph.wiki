@@ -153,21 +153,15 @@ The toolbar of the histogram plot is similar to that of the . The number of bins
 The volcano plot is a scatterplot that visualizes the statistical
 significance (P-value) that two features are differentially expressed (on the Y-axis) versus the fold-change between the two features (on the X-axis) (see [Figure 18]()). The user can select which sets of samples to compare (e.g., all *leaf* samples versus all *root* samples). Section [Differential Expression Analysis](#Differential-Expression-Analysis#differential-expression-analysis) describes how to calculate differential expression (DEA) in MOG .
 
-Correlation Histogram
----------------------
+## 7.7 Correlation Histogram
 
-A correlation histogram visualizes the distribution of correlation
-values across a given set of samples(see ). MOG shows the number of
-correlations of a given correlation value for pairwise comparisons of
-user-selected features.
+A correlation histogram visualizes the distribution of correlation values across a given set of samples(see ). MOG shows the number of correlations of a given correlation value for pairwise comparisons of user-selected features.
 
 To plot a correlation histogram:
 
-![ select correlation plot](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectcorrhist.png)
 
-1.  In the menubar located at the top in the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), CLICK Plot --> Correlation Histogram and choose the column containing correlations to be plotted.
+1. ![](../wiki/Images/selectcorrhist.png) 
+   In the menubar located at the top in the ["Feature metadata" pane.](#The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), CLICK Plot --> Correlation Histogram and choose the column containing correlations to be plotted.
 
-2.  A correlation histogram plot is displayed in a new window. This
-    correlation histogram shows the distribution of pairwise Spearman
-    correlation values for a user-selected gene compared to all other
-    genes. Bin size is 10.
+2.  ![](../wiki/Images/corrhistDisp.png) 
+    A correlation histogram plot is displayed in a new window. This correlation histogram shows the distribution of pairwise Spearman correlation values for a user-selected gene compared to all other genes. Bin size is 10.
