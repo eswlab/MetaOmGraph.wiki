@@ -1,7 +1,5 @@
 MetaOmGraph User Guide
 ---
-yusuf
-Author:
 - 
   <div align="center"> Urminder Singh and Eve Syrkin Wurtele</div>
   <div align="center">Bioinformatics and Computational Biology,</div>
@@ -16,7 +14,7 @@ Author:
 
 
 ---
-![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_guide_cover.png)
+![](../wiki/Images/MOG_guide_cover.png)
 **MOG is straightforward to use.** *(Left)* Colleague Dr. Nemi Wurtele
 studying the coexpression cluster of the human MUT gene
 (methylmalonyl-CoA mutase (MUT) (EC 5.4.99.2) in RNA-Seq data from
@@ -31,7 +29,7 @@ of the CCC endosomal recycling complex.
 
 ## Introduction
 
-![An overview of MOG's modules. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_flowchart.png)
+![An overview of MOG's modules. ](../wiki/Images/MOG_flowchart.png)
 MetaOmGraph (**MOG**) is user-centered software written in Java to
 interactively explore and visualize large datasets. MOG can handle big
 datasets by an efficient handling of data files. This is achieved via a

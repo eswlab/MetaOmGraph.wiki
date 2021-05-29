@@ -32,4 +32,4 @@ metadata file, and the data file) in the same directory** (It is OK to add other
 ## 2.4 Start MetaOmGraph
 **DOUBLE CLICK** on the .jar file icon.
 After starting MOG correctly, MOG’s welcome dialog will be displayed on the screen.
-![](wiki/Images/WelcomeImage.png)
+![](../wiki/Images/WelcomeImage.png)
