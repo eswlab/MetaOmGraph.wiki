@@ -15,7 +15,7 @@ Citation: [Urminder Singh, Manhoi Hur, Karin Dorman, Eve Syrkin Wurtele, MetaOmG
 
 
 ---
-![](../wiki/Images/MOG_guide_cover.png)
+![](Images/MOG_guide_cover.png)
 **MOG is straightforward to use.** **(Left)** Colleague Dr. Nemi Wurtele
 studying the coexpression cluster of the human MUT gene
 (methylmalonyl-CoA mutase (MUT) (EC 5.4.99.2) in RNA-Seq data from
