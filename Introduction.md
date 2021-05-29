@@ -1,6 +1,5 @@
 MetaOmGraph User Guide
 ---
-- 
   <div align="center"> Urminder Singh and Eve Syrkin Wurtele</div>
   <div align="center">Bioinformatics and Computational Biology,</div>
   <div align="center">Center for Metabolic Biology,</div>
