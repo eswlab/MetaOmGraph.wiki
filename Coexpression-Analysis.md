@@ -19,7 +19,7 @@ Correlations between features are helpful in finding features that are coexpress
 
 2. ![](../wiki/Images/selectCorr.png)<br></br>CLICK the "Statistical Analysis" button in the ["Feature metadata" pane.](Main-MOG-GUI#figure4) menubar.
 3. ![](../wiki/Images/saveCorr.png)<br></br>Select a coexpression method (Pearson, Spearman, or MI). When prompted, enter a name to save your results. This name will be saved in the ["Feature Metadata" table](Main-MOG-GUI#figure4).
-4. ![](../wiki/Images/corrbtw.png)<br></br>The i^{th} row in the column represents the computed correlation value of selected feature with the i^{th} feature.
+4. ![](../wiki/Images/corrRes.png)<br></br>The i^{th} row in the column represents the computed correlation value of selected feature with the i^{th} feature.
 
 The column containing the coexpression results is saved with the MOG project. Correlation columns can be deleted by selecting \"Remove Correlation\" in [step 2](#step2). The \"View correlation details\" option in [step 2](#step2) shows the details (if available) about the computed correlation. For example, if a correlation is computed with a P-Value then the p-values could be seen with \"View correlation details\".
 To remove a MOG-computed correlation: 
@@ -43,7 +43,7 @@ For permutation (8 ([Algorithm 1](#algorithm1))) the user can select blocks to p
 Pairwise matrices of correlations of each feature to each other feature serve as the basis for clustering. This has been implemented for Pearson and Spearman correlations.
 1. To compute Pearson Correlation matrix: Select \"Differential correlation\" option through "Statistical Analysis --> Correlation --> Pearson correlation matrix (see [Figure 12](#figure12)).
 2. To compute Pearson Correlation matrix: Select "Differential correlation" option through "Statistical Analysis --> Correlation --> Spearman correlation matrix.
-3. Enter file name to save the results.
+3. Enter file name to save the results.<br></br>
 **Note:** Computing all pairwise correlations for thousands of features can take significant time (minutes) depending on the number of samples. To compute pairwise correlations for only a given set of features, make a list of those features and select that list before the analysis (see [Feature List](Sort_Subset_Transform_Analyze_Reorder#53-feature-lists)).
 
 ### 6.2.1 Differential Correlation Analysis
@@ -58,12 +58,14 @@ To compute differential correlation for a given feature under between two groups
 1. Select \"Differential correlation\" option through "Statistical Analysis --> Correlation --> Differential correlation --> New Differential Correlation (see [Figure 13](#figure13)).
 2. A dialog identical to ["Differential Expression Analysis" window](Differential-Expression-Analysis#81-differential-expression-analysis-window) will appear.
 3. Add samples to the groups (see ["Differential Expression Analysis" window](Differential-Expression-Analysis#81-differential-expression-analysis-window))
-4. CLICK OK. The results will be displayed in a new window.
+4. CLICK OK. The results will be displayed in a new window.<br></br>
+   
 To compute differential correlation from existing Pearson's correlation columns:
+
 1. Select "Differential correlation" option through "Statistical Analysis --> Correlation --> Differential correlation --> From Existing Columns (see [Figure 13](#figure13)).
 2. Select the first correlation column and enter *N1* which is the number of samples used in the calculation.
 3. Select the second correlation column and enter *N2* which is the number of samples used in the calculation.
-4. The results will be displayed in a new window.
+4. The results will be displayed in a new window.<br></br>
 **Note:** Because the goal of finding differential correlation is to identify if the correlations of a feature with other features changes over different groups, the user must carefully choose the correlation columns (which contains the correlation of a feature with other features under different samples) and enter the correct group sizes. The interpretation of the results is up to the user.
 
 ## 6.3 Correlation Between Samples
