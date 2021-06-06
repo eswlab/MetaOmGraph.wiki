@@ -18,7 +18,7 @@ Apply a data transformation by:
     applied, all subsequent analysis/visualizations will use the
     transformed data.
 
-## 5.3 Feature "Lists"
+## 5.3 Feature Lists
 
 The features in the data file can be arranged into virtual subsets (lists). This allows for easy access to features of interest. For example, from a RNA-Seq dataset of human disease, the user can make a list of all the genes up-regulated in breast cancer.
 

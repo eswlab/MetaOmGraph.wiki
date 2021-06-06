@@ -10,7 +10,7 @@ To create a line chart:
 
 
 1. ![](../wiki/Images/selectlinechart.png)<br></br>
-   Select rows to plot from the ["Feature metadata" pane.](Main-MOG-GUI#figure4). E.g., to get a set of desired genes do a statistical analysis so genes highly correlated to your gene of interest will be at the top of the chart, make a custom list, or filter based on a characteristic of interest.<br></br>
+   Select rows to plot from the ["Feature metadata" pane](Main-MOG-GUI#figure4). E.g., to get a set of desired genes do a statistical analysis so genes highly correlated to your gene of interest will be at the top of the chart, make a custom list, or filter based on a characteristic of interest.<br></br>
     **Note**: Selecting too many rows will slow down the performance of MOG for big datasets. E.g., don't try to plot hundreds or thousands of genes at once.
 
 2. ![](../wiki/Images/lineChart.png)<br></br>
@@ -28,7 +28,7 @@ A new window containing the line chart appears with:
 <a id = "figure14"></a>
 
 ![](../wiki/Images/lcdispArea.png)<br></br>
-*Figure 14 line Chart Display Area*
+*Figure 14: line Chart Display Area*
 
 The X-axis represents the samples and the Y-axis represents the value of each feature. Each line is a *series* of connected points that represents an individual feature and its changes in value across all samples. At the bottom is a legend showing the color of line that represent each feature.
 SELECT AN AREA holding left-CLICK to zoom the line chart to that area.
@@ -42,7 +42,7 @@ The line chart toolbar ([Figure 15](#figure15)) lets a user customize, interact 
 <a id="figure15"></a>
 
 ![](../wiki/Images/lctbarpng.png)<br></br>
-*Figure 15 line Chart Toolbar.*
+*Figure 15: line Chart Toolbar.*
 
 Toolbar components are:
 1. ![](../wiki/Images/document-properties.png) Set properties: Opens a new dialog box to change chart background color, fonts, and axis labels.
@@ -103,10 +103,10 @@ A line chart with averaged replicates is a line chart in which the data of repli
 To create a line chart with averaged replicates:
 
 1. ![](../wiki/Images/rowSelection.png)<br></br>
-   In the ["Feature metadata" pane.](#The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , select rows to plot. **Note**: Selecting too many rows may slow down the performance of MOG.
+   In the ["Feature metadata" pane](Main-MOG-GUI#figure4), select rows to plot. **Note**: Selecting too many rows may slow down the performance of MOG.
 
 2. ![](../wiki/Images/selectlinechartavg.png)<br></br>
-   In the menubar located at the top in the ["Feature metadata" pane.](Main-MOG-GUI#figure4), CLICK Plot -->Selected Rows -->Line Chart with Averaged Replicates. Choose \"default grouping\" to average the samples under the default metadata header. To choose a different grouping, CLICK \"Choose grouping\".
+   In the menubar located at the top in the ["Feature metadata" pane](Main-MOG-GUI#figure4), CLICK Plot -->Selected Rows -->Line Chart with Averaged Replicates. Choose \"default grouping\" to average the samples under the default metadata header. To choose a different grouping, CLICK \"Choose grouping\".
 
 3. ![](../wiki/Images/lineChartAVGDisp.png)<br></br>
    A line chart with means +- standard deviations of each value for each feature is displayed.
@@ -118,10 +118,10 @@ A scatter plot visualizes data as the values for one feature in a each of a set 
 To create a scatter plot with selected features, perform the following steps:
 
 1. ![](../wiki/Images/rowSelection.png)<br></br>
-   In the ["Feature metadata" pane.](Main-MOG-GUI#figure4), select rows to plot. **Note:** Selecting hundreds of rows will slow down the performance of MOG.
+   In the ["Feature metadata" pane](Main-MOG-GUI#figure4), select rows to plot. **Note:** Selecting hundreds of rows will slow down the performance of MOG.
 
 2. ![](../wiki/Images/selectscatter.png)<br></br>
-   In the menubar at the top of the ["Feature metadata" pane.](Main-MOG-GUI#figure4) , CLICK Plot -->Selected Rows --->Scatter Plot.
+   In the menubar at the top of the ["Feature metadata" pane](Main-MOG-GUI#figure4) , CLICK Plot -->Selected Rows --->Scatter Plot.
 
 3. ![](../wiki/Images/splotDisp.png)<br></br>
    A new frame containing the scatter plot is displayed. Each color in the scatter plot compares the values for a different pair of features. In this example, the features are genes. The red dots compare the expression values of gene ATMG00640 (X-axis) and gene ATMG00520 (Y-axis) in each sample. The blue dots compare the values of gene ATMG00640 (X-axis) and gene ATMG00650 (Y-axis). The toolbar of the scatter plot is similar to that of the [line chart](#71-line-charts) thus a user can interact with the data and metadata in multiple ways.
@@ -134,10 +134,10 @@ A box plot helps understand the distribution of the data. MOG can plot multiple 
 To create a box plot:
 
 1. ![](../wiki/Images/rowSelection.png)<br></br> 
-   In the ["Feature metadata" pane.](Main-MOG-GUI#figure4) , select rows to plot the in the chart. **Note** Selecting too many rows may slow down the performance of MOG.
+   In the ["Feature metadata" pane](Main-MOG-GUI#figure4) , select rows to plot the in the chart. **Note** Selecting too many rows may slow down the performance of MOG.
 
 2. ![](../wiki/Images/selectboxplot.png)<br></br>
-   In the menubar located at the top in the ["Feature metadata" pane.](Main-MOG-GUI#figure4) , CLICK Plot -->Selected Rows -->Box Plot.
+   In the menubar located at the top in the ["Feature metadata" pane](Main-MOG-GUI#figure4), CLICK Plot -->Selected Rows -->Box Plot.
 
 3. ![](../wiki/Images/boxplotDisp.png)<br></br>
    A box plot is displayed in a new frame. The toolbar of box plots is similar to that of [line chart](#71-line-charts).
@@ -149,10 +149,10 @@ The histograms visualize the distribution of values in a dataset for selected fe
 To create a histogram:
 
 1. ![](../wiki/Images/rowSelection.png)<br></br> 
-   In the ["Feature metadata" pane.](Main-MOG-GUI#figure4), select the rows to the plot. **Note** Selecting too many rows may slow down the performance of MOG.
+   In the ["Feature metadata" pane](Main-MOG-GUI#figure4), select the rows to the plot. **Note** Selecting too many rows may slow down the performance of MOG.
 
 2. ![](../wiki/Images/selecthist.png)<br></br> 
-   In the menubar at the top in the ["Feature metadata" pane.](Main-MOG-GUI#figure4), CLICK Plot -->Selected Rows-->Histogram.
+   In the menubar at the top in the ["Feature metadata" pane](Main-MOG-GUI#figure4), CLICK Plot -->Selected Rows-->Histogram.
 
 3. ![](../wiki/Images/histDisp.png)<br></br>
    A histogram is displayed in a new window. In the histogram shown, four genes were selected for plotting. Each color represents the distribution of a particular gene. Bin size was 100 samples. The green gene has a broader distribution and is more highly expressed. Although four genes are plotted, the values for one gene (pink) are obscured. CLICKing on that particular gene will bring its values to the forefront.
@@ -176,9 +176,8 @@ A correlation histogram visualizes the distribution of correlation values across
 
 To plot a correlation histogram:
 
-
 1. ![](../wiki/Images/selectcorrhist.png)<br></br> 
-   In the menubar located at the top in the ["Feature metadata" pane.](Main-MOG-GUI#figure4), CLICK Plot --> Correlation Histogram and choose the column containing correlations to be plotted.
+   In the menubar located at the top in the ["Feature metadata" pane](Main-MOG-GUI#figure4), CLICK Plot --> Correlation Histogram and choose the column containing correlations to be plotted.
 
 2.  ![](../wiki/Images/corrhistDisp.png)<br></br> 
     A correlation histogram plot is displayed in a new window. This correlation histogram shows the distribution of pairwise Spearman correlation values for a user-selected gene compared to all other genes. Bin size is 10.

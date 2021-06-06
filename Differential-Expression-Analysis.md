@@ -26,7 +26,7 @@ The "[Differential Expression Analysis](#81-differential-expression-analysis-win
 8. ![](../wiki/Images/DEA8.png) Group name: User inputs a name for the second group in this text field. (right table).
 9. ![](../wiki/Images/DEA9.png) n=: Displays the total number of samples currently included in second group (right table).
 10. ![](../wiki/Images/DEA10.png)<br></br> The table on the left of the window (enlarged) shows the samples (n=123) in the user-designated \"Seed\" group from a set of microarray studies. Buttons at the bottom add or remove samples. "Add" button opens up the ["Metadata Search" panel](Sort_Subset_Transform_Analyze_Reorder#figure9) where a user can search for samples by metadata and add these samples to the group. \"Remove\" button removes the selected rows from the table. \"Search\" opens up ["Metadata Search" panel](Sort_Subset_Transform_Analyze_Reorder#figure9) where a user can search the samples already included in the list by metadata. The search results are moved to top and selected.
-11. ![](../wiki/Images/DEA1.png) Press this button to start the differential expression analysis.
+11. ![](../wiki/Images/DEA11.png) Press this button to start the differential expression analysis.
 
 ## 8.2 Differential Expression Results window
 
