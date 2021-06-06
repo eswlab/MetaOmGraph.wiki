@@ -24,7 +24,7 @@ MOG is freely available to download from http://metnetweb.gdcb.iastate.edu/MetNe
 **DOUBLE CLICK** on the .jar file icon.
 After starting MOG correctly, MOG’s welcome dialog will be displayed on the screen.
 
-<p id = "figure2"></p>
+<a id = "figure2"></a>
 
-![welcome image](../wiki/Images/welcomEmpty.png)</br>
+![welcome image](../wiki/Images/welcomEmpty.png)<br></br>
 *Figure 2: MOG welcome dialog*
