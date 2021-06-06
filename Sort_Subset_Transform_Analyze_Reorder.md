@@ -5,15 +5,15 @@ the multidimensional dataset that can be explored from different perspectives.
 
 MOG links the two data components virtually upon parsing the data and metadata files. This means that manipulating the samples through the metadata table or metadata tree will also affect the feature data. E.g., if a user analyzes a subset of RNA-Seq samples, the Pearson correlation between two genes will change according to their values in that subset.
 
-## 5.1 Choosing the Replicate Column {#id}
+## 5.1 Choosing the Replicate Column
 
-MOG keeps a variable called \"Replicate column\" which stores a chosen factor (or column), from the sample metadata, by the user. This column is then used in plotting average values (by averaging over the replicates) or for defining blocks for the permutation test. By default, the replicate column is chosen to be the one which is at the topmost level in the hierarchical structure defined by the user (see section [Metadata Table To Tree](Create-Own_Project#923-the-"metadata-table-to-tree"-window)). A replicate column could be changed via the [properties panel](Change-Project-Properties-and-MOG-Properties#figure26) .
+MOG keeps a variable called \"Replicate column\" which stores a chosen factor (or column), from the sample metadata, by the user. This column is then used in plotting average values (by averaging over the replicates) or for defining blocks for the permutation test. By default, the replicate column is chosen to be the one which is at the topmost level in the hierarchical structure defined by the user (see section [Metadata Table To Tree](Create-Own_Project#923-the-metadata-table-to-tree-window)). A replicate column could be changed via the [properties panel](Change-Project-Properties-and-MOG-Properties#figure26) .
 
 ## 5.2 Transform Data
 
 MOG has options to apply commonly-used transformations to the data.
 Apply a data transformation by:
-1.  ![](../wiki/Images/DataTransformMenu.png)</br>From the "Parent Window Menubar", CLICK "Edit --> Transform Data"
+1.  ![](../wiki/Images/DataTransformMenu.png)<br></br>From the "Parent Window Menubar", CLICK "Edit --> Transform Data"
 2.  Choose a data transform (e.g. log2). After the transformation is
     applied, all subsequent analysis/visualizations will use the
     transformed data.
@@ -24,30 +24,30 @@ The features in the data file can be arranged into virtual subsets (lists). This
 
 ### 5.3.1 Create a New List
 
-1. ![](../wiki/Images/rowSelection.png)</br>From the ["Feature MetaData Table"](Main-MOG-GUI#figure4) select the rows to be included in the list.
+1. ![](../wiki/Images/rowSelection.png)<br></br>From the ["Feature MetaData Table"](Main-MOG-GUI#figure4) select the rows to be included in the list.
 (This is just one way to make a list. Lists can also be created from imported texts files, or after statistical analyses (e.g., see [Section 8.2](Differential-Expression-Analysis#82-differential-expression-results-window)))
-2. ![](../wiki/Images/createList.png)</br>In the List Panel (to left of the ["Feature MetaData Table"](Main-MOG-GUI#figure4)), CLICK the **+** icon ("Create New List").
-3. ![](../wiki/Images/CreateNewListPanel.png)</br>A "Create New List" panel will be displayed. The table on the right ("In List") displays the features of the new list; the table on the left ("Not In List") displays left-out features. This panel allows a user to add or remove features from the list. Users can search features by CLICKing the "Search" button at top of each table.
+2. ![](../wiki/Images/createList.png)<br></br>In the List Panel (to left of the ["Feature MetaData Table"](Main-MOG-GUI#figure4)), CLICK the **+** icon ("Create New List").
+3. ![](../wiki/Images/CreateNewListPanel.png)<br></br>A "Create New List" panel will be displayed. The table on the right ("In List") displays the features of the new list; the table on the left ("Not In List") displays left-out features. This panel allows a user to add or remove features from the list. Users can search features by CLICKing the "Search" button at top of each table.
 Once you're done, CLICK \"Create\".
-4. ![](../wiki/Images/enterListName.png)</br>Enter a name and CLICK "OK" to save the list.
-5. ![](../wiki/Images/listcreateRES.png)</br>The new list will be added to the List Panel.
+4. ![](../wiki/Images/enterListName.png)<br></br>Enter a name and CLICK "OK" to save the list.
+5. ![](../wiki/Images/listcreateRES.png)<br></br>The new list will be added to the List Panel.
 
 ### 5.3.2 Edit a List
 
-1. ![](../wiki/Images/listcreateRES.png)</br>In the List Panel ( to left of the ["Feature MetaData Table"](Main-MOG-GUI#figure4)), select the list to be edited.
-2. ![](../wiki/Images/editList.png)</br>CLICK the "Edit List" Button.
-3. ![](../wiki/Images/createList.png)</br>A "Create New List" panel will be displayed. Using this panel, the list can be edited as describe in Step 3 of creating a new list. After editing the list CLICK OK to save the changes.
+1. ![](../wiki/Images/listcreateRES.png)<br></br>In the List Panel ( to left of the ["Feature MetaData Table"](Main-MOG-GUI#figure4)), select the list to be edited.
+2. ![](../wiki/Images/editList.png)<br></br>CLICK the "Edit List" Button.
+3. ![](../wiki/Images/createList.png)<br></br>A "Create New List" panel will be displayed. Using this panel, the list can be edited as describe in Step 3 of creating a new list. After editing the list CLICK OK to save the changes.
 
 ### 5.3.3 Delete a List
 
-1. ![](../wiki/Images/listcreateRES.png)</br>In the list panel (left of ["Feature MetaData Table"](Main-MOG-GUI#figure4)), select the list to be deleted.
-2. ![](../wiki/Images/deleteList.png)</br>CLICK the **-** icon ("Delete List") and CLICK "OK" when asked for confirmation.
+1. ![](../wiki/Images/listcreateRES.png)<br></br>In the list panel (left of ["Feature MetaData Table"](Main-MOG-GUI#figure4)), select the list to be deleted.
+2. ![](../wiki/Images/deleteList.png)<br></br>CLICK the **-** icon ("Delete List") and CLICK "OK" when asked for confirmation.
 
 ### 5.3.4 Renaming List
 
 To rename an existing list perform the following steps:
-1. ![](../wiki/Images/listcreateRES.png)</br>In the list panel located in the left of "[Feature Metadata](Main-MOG-GUI#figure4)" pane, select the list to be renamed (mylist in this example).
-2. ![](../wiki/Images/renameList.png)</br>CLICK the "Rename List" icon and enter a new name.
+1. ![](../wiki/Images/listcreateRES.png)<br></br>In the list panel located in the left of "[Feature Metadata](Main-MOG-GUI#figure4)" pane, select the list to be renamed (mylist in this example).
+2. ![](../wiki/Images/renameList.png)<br></br>CLICK the "Rename List" icon and enter a new name.
 
 ## 5.4 Search or Filter Sample Metadata
 
@@ -58,28 +58,28 @@ The search and filter operations allow the user to choose or exclude samples for
 MOG allows a user to search the sample metadata using queries constructed via the "Metadata Search" panel [5.4.2(#542-Metadata-Search-Panel). This panel allows a user to interactively create complex search queries by combining simple queries.
 
 To search metadata:
-1. ![](../wiki/Images/metadataSearch.png)</br>From the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) or ["Sample Metadata Tree"](Main-MOG-GUI#figure5) pane select "Search" from the menubar.
-2. ![](../wiki/Images/MetadataSearchPanel.png)</br>A ["Metadata Search"](#figure9) panel will be displayed. Create the search query in the "Metadata Search" panel (see Section [5.4.2](#542-Metadata-Search-Panel)). and press OK.
-3. ![](../wiki/Images/MetadataSearchRes.png)</br>The search results will be highlighted in the Sample Metadata Table or the Sample Metadata Tree.
+1. ![](../wiki/Images/metadataSearch.png)<br></br>From the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) or ["Sample Metadata Tree"](Main-MOG-GUI#figure5) pane select "Search" from the menubar.
+2. ![](../wiki/Images/MetadataSearchPanel.png)<br></br>A ["Metadata Search"](#figure9) panel will be displayed. Create the search query in the "Metadata Search" panel (see Section [5.4.2](#542-Metadata-Search-Panel)). and press OK.
+3. ![](../wiki/Images/MetadataSearchRes.png)<br></br>The search results will be highlighted in the Sample Metadata Table or the Sample Metadata Tree.
 
 ### 5.4.2 Metadata Search Panel
 
-<p id = "figure9"></p>
+<a id = "figure9"></a>
 
-![](../wiki/Images/MetadataSearchPanel.png)
+![](../wiki/Images/MetadataSearchPanel.png)<br></br>
 *Figure 9: Metadata Search Panel.*
 
 The "Metadata Search" panel allows a user to enter search queries to
 search the metadata. It is divided into a query component (left) and a
 query construction component (right).
 
--  "Query" panel</br>
-![](../wiki/Images/MetadatasearchQryPanel.png)</br>
+-  "Query" panel<br></br>
+![](../wiki/Images/MetadatasearchQryPanel.png)<br></br>
    The "Query" panel shows the saved queries. A query can be saved or removed by CLICKing the icons at the top.
    DOUBLE CLICKing an existing query loads that query to the "Query Construction" panel.
 
--  "Query Construction" panel</br>
-![](../wiki/Images/MetadatasearchMainPanel.png)</br>
+-  "Query Construction" panel<br></br>
+![](../wiki/Images/MetadatasearchMainPanel.png)<br></br>
     The "Query Construction" panel is where the query is constructed. Each row represents a single query. Multiple queries could be combined using the top radio buttons which can match all of the queries or match at least one of the query. CLICK the More button to add more search queries and Fewer to remove queries starting from the bottom.
     **TIPS**: Pay attention to whether the "match all", or "match any" button is selected. Don't forget to save the search terms if you wish to use them again or keep a record of them.
 
@@ -89,7 +89,7 @@ Samples in a project can be filtered-out *temporarily*. After filtering,
 the MOG Sample Metadata Tree and Sample Metadata Table will display only the included samples. All subsequent analysis will be limited to the included samples.
 
 To filter samples:
-1. ![](../wiki/Images/FilterSampleMenu.png)</br>In ["Sample Metadata Table pane"](Main-MOG-GUI#figure5) select "Edit$->$Filter$->$By Row" from the Menubar. There are four filter options:
+1. ![](../wiki/Images/FilterSampleMenu.png)<br></br>In ["Sample Metadata Table pane"](Main-MOG-GUI#figure5) select "Edit$->$Filter$->$By Row" from the Menubar. There are four filter options:
     1. **Filter Selected Rows**: Filters selected rows (samples) in the metadata table. The user can specify to either keep or remove samples from the current filter.
     2. **Filter Last Searched**: The most recently selected samples (highlighted due to the search operation) are shown. The user can specify to either keep or remove samples.
     3. **Advance Filter**: This option will open the ["Advance Sample Filter"](#544-advance-sample-filter-window)" window (described below)from which users can interactively filter samples. **Note** the same ["Advance Sample Filter"](#544-advance-sample-filter-window) window can be accessed from the "Parent window's menubar" by CLICKing "Edit$->$Manage Samples".
@@ -100,9 +100,9 @@ To filter samples:
 
 The ["Advance Sample Filter Window"](#figure10) allows a user to flexibly manage the samples in the project ([Figure 10](#figure10))
 
-<p id = "figure10"></p>
+<a id = "figure10"></a>
 
-![](../wiki/Images/AdvanceFilterWindow.png)
+![](../wiki/Images/AdvanceFilterWindow.png)<br></br>
 *Figure 10: Advance Sample Filter Window.*
 -  This window contains a top button panel and two panels to display two tables.
 -  The **left panel** contains table and a button panel for the currently **included samples** in the project. The buttons "Search Included" will open up a ["Metadata Search" panel](#542-metadata-search-panel) to search in the currently included samples only. The samples could be searched, selected and moved to the excluded table using the "Move selected button" at the top.
@@ -113,10 +113,10 @@ The ["Advance Sample Filter Window"](#figure10) allows a user to flexibly manage
 
 Entire Metadata Columns can be filtered out. This doesn't alter the analysis but does pare down the number of metadata columns in the .mog project.
 
-<p id = "figure11"></p>
-![](../wiki/Images/FilterMetadataColumn.png)
+<a id = "figure11"></a>
+![](../wiki/Images/FilterMetadataColumn.png)<br></br>
 *Figure 11: Metadata Column Filter Window*
-1. ![](../wiki/Images/selectlinechartavg.png)</br>In ["Sample Metadata Table pane"](Main-MOG-GUI#figure5) select "Edit --> --> By Column" from the menubar. There are
+1. ![](../wiki/Images/selectlinechartavg.png)<br></br>In ["Sample Metadata Table pane"](Main-MOG-GUI#figure5) select "Edit --> --> By Column" from the menubar. There are
 two options:
     1. **Select columns** will open a "Metadata Column Filter" window ([Figure 11](#figure11)). In this window select the columns to remove and press "Done".
         OR
