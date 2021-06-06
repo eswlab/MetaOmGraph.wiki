@@ -53,7 +53,7 @@ If the data in the preview looks OK then proceed with the metadata import step. 
 1. In the ”[Import Metadata]()” window, select the ”Sample Id Column” located in the topmost panel. The ”Sample Id Column” is the column in the metadata file which contains the sample id. Although, MOG will automatically detect this column based on the sample ids from the data file the user should check if the correct column is selected.
 2. CLICK ”Next” located in the bottom most panel.
 
-#### 9.2.3 The "Metadata Table to Tree" window
+### 9.2.3 The "Metadata Table to Tree" window
 After CLICKing ”Next” in [step 2]() ”[Import Metadata]()” window will close and a new window ”[Metadata Table to Tree]()” will
 appear. This window provides and interface to interactively map the tabular metadata into a hierarchical tree structure.
 To enable MOG to read the sample metadata, the user maps the sample metadata columns to a hierarchical structure

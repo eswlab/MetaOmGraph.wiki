@@ -9,4 +9,4 @@ CLICK on the ”**Open another project**” icon, and locate a project file in y
 prompts and the MOG main window will open.
 CURRENT PROJECTS. We have placed large, pre-made projects on the website for your use. These include: human,
 yeast, and Arabidopsis RNA-Seq data and metadata; Arabidopsis microarray data and metadata; and more (See [Create
-Your Own Projects]()).
+Your Own Projects](Create-Own_Project#9-Create-Your-Own-Projects)).

@@ -21,7 +21,7 @@
 
 [11. Change Project Properties and MOG Properties](Change-Project-Properties-and-MOG-Properties) 
 
-[12. Reproducibility](https://github.com/zoomzoombloom/MetaOmGraph/wiki/12.-reproducibility)
+[12. Reproducibility](Reproducibility)
 
 
 # 1. Introduction
