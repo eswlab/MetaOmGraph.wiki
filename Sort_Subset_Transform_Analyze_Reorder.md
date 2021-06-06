@@ -114,6 +114,7 @@ The ["Advance Sample Filter Window"](#figure10) allows a user to flexibly manage
 Entire Metadata Columns can be filtered out. This doesn't alter the analysis but does pare down the number of metadata columns in the .mog project.
 
 <a id = "figure11"></a>
+
 ![](../wiki/Images/FilterMetadataColumn.png)<br></br>
 *Figure 11: Metadata Column Filter Window*
 1. ![](../wiki/Images/selectlinechartavg.png)<br></br>In ["Sample Metadata Table pane"](Main-MOG-GUI#figure5) select "Edit --> --> By Column" from the menubar. There are
