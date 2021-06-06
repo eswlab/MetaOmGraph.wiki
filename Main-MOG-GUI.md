@@ -1,8 +1,8 @@
 # 4 The Main MOG GUI: Window to Data Analysis
 
-<p id = "figure3"></p>
+<a name="figure3"></p>
 
-![Mogwindow](../wiki/Images/mainMOG2.png)
+![Mogwindow](../wiki/Images/mainMOG2.png)</br>
 Figure 3: MOG main window
 
 Click on an existing .mog project; MOG will import the data and metadata and create a new .mog project. The ”[Main MetaOmGraph](#figure3)” window will be visible ([Figure 3](#figure3)) that displays the data and feature metadata. Above the main window is a menu bar. (In MAC, this menu bar is at the top left, and not attached to the main window.) The ”[Main MetaOmGraph](#figure3)” window is the place to access all the data. From it, you can perform analyses, and create visualizations. It contains three panes:

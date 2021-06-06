@@ -26,5 +26,5 @@ After starting MOG correctly, MOG’s welcome dialog will be displayed on the sc
 
 <p id = "figure2"></p>
 
-![welcome image](../wiki/Images/welcomEmpty.png)
+![welcome image](../wiki/Images/welcomEmpty.png)</br>
 *Figure 2: MOG welcome dialog*
