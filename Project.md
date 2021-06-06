@@ -1,5 +1,3 @@
-[//]: # (author: Sumanth)
-
 # 3 Open a Project
 
 ## 3.1 Open a project

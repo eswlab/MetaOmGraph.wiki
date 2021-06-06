@@ -2,7 +2,7 @@
 
 <a name="figure3"></a>
 
-![Mogwindow](../wiki/Images/mainMOG2.png)</br>
+![Mogwindow](../wiki/Images/mainMOG2.png)<br></br>
 *Figure 3: MOG main window*
 
 Click on an existing .mog project; MOG will import the data and metadata and create a new .mog project. The ["Main MetaOmGraph"](#figure3) window will be visible ([Figure 3](#figure3)) that displays the data and feature metadata. Above the main window is a menu bar. (In MAC, this menu bar is at the top left, and not attached to the main window.) The ["Main MetaOmGraph"](#figure3) window is the place to access all the data. From it, you can perform analyses, and create visualizations. It contains three panes:
@@ -16,7 +16,7 @@ Click on an existing .mog project; MOG will import the data and metadata and cre
 ### 4.0.1 The layout of the "Feature Metadata" Table
 <a id="figure4"></a>
 
-![](../wiki/Images/FMD2.png)</br>
+![](../wiki/Images/FMD2.png)<br></br>
 *Figure 4: Feature Metadata pane. The first column, ProbeName, contains the unique feature IDs.*
 
 The ”[Feature Metadata](#figure4)” pane in the ”[Main MetaOmGraph](#figure3)” window lets a user search or select features (genes in this example), and make feature lists (leaf DWN and leaf UP in this example).
@@ -24,9 +24,9 @@ The ”[Feature Metadata](#figure4)” pane in the ”[Main MetaOmGraph](#figure
 **Feature Metadata Table** Displays the [unique ID for each feature](#figure21) (required) and [metadata about each feature](#figure21) (optional). Users can use select or search features of interest in the table based on its metadata; these features can be analyzed or visualized.
 
 **Menubar** The menubar directly above the ”Feature Metadata” table provides options to screen features, analyze the data, visualize the data, save and search. Options are:
-1. ![](../wiki/Images/chart_line.png)</br>Plot: Reveals options to visualize the feature data across the samples.
-2. ![](../wiki/Images/accessories-calculator.png)</br>Statistical analysis: Reveals options to determine coexpression or cluster the features based on their numerical values across the samples.
-3. ![](../wiki/Images/excel16.png)</br>Export: Exports the metadata displayed in the feature metadata table to a .txt file. Note if a sublist has been selected (see List Panel), then only the metadata of the features in that sub-list will be exported.
+1. ![](../wiki/Images/chart_line.png) Plot: Reveals options to visualize the feature data across the samples.
+2. ![](../wiki/Images/accessories-calculator.png) Statistical analysis: Reveals options to determine coexpression or cluster the features based on their numerical values across the samples.
+3. ![](../wiki/Images/excel16.png) Export: Exports the metadata displayed in the feature metadata table to a .txt file. Note if a sublist has been selected (see List Panel), then only the metadata of the features in that sub-list will be exported.
 4. Filter: Type into the textfield to filter the Feature Metadata Table, retaining only those rows that match userinput text.
    
 **List Panel** The List Panel (far left) contains user-created lists for the project. A list is a collection of features; in this example, one list contains those genes that are downregulated in leaf compared to pollen (leafDWN). Lists can be added, edited, merged, named and saved.
@@ -46,7 +46,7 @@ The lists can be manipulated in more complex ways (see [Feature Lists](Sort_Subs
 
 <a id = "figure5"></a>
 
-![Sample Metadata Tree pane](../wiki/Images/SampMDTree2.png)</br>
+![Sample Metadata Tree pane](../wiki/Images/SampMDTree2.png)<br></br>
 *Figure 5: Sample Metadata Tree pane.*
 
 **Tree panel** The left panel is a hierarchical representation of the sample metadata. Any node selected in the tree updates the content in the table at the right.
@@ -64,7 +64,7 @@ The lists can be manipulated in more complex ways (see [Feature Lists](Sort_Subs
 
 <a id="figure6"></a>
 
-![](../wiki/Images/SampMDTab.png)</br>
+![](../wiki/Images/SampMDTab.png)<br></br>
 *Figure 6: Sample Metadata Table pane.*
 
 **Table panel** The sample metadata is displayed in a table in the [”Sample Metadata Table”](#figure6). This table shows the metadata for the samples currently included in the project. Individual rows from this table could be selected using the mouse. The table columns could be sorted by clicking the header of each column.
@@ -74,7 +74,7 @@ The lists can be manipulated in more complex ways (see [Feature Lists](Sort_Subs
 
 At any point, the current project can be saved. Once a project is saved, the user can directly open this project and can share it with others. Saving a project saves all the lists and analysis done with the project. MOG projects are saved with a .mog extension.
 To save a project:
-1. ![](../wiki/Images/saveProj.png)</br>CLICK ”File” in the ”parent window”
+1. ![](../wiki/Images/saveProj.png)<br></br>CLICK ”File” in the ”parent window”
 2. CLICK ”Save” to save the project. (If saving a new project or renaming an existing project, CLICK ”Save As” and name the project.)
 
 **Note:** MOG asks a user to save the project if s/he tries to exit MOG with unsaved changes in the project. When a project is saved MOG remembers the location of the data and metadata files, and other configurations used when creating the project, and thus can re-open the files exactly as created.
@@ -85,7 +85,7 @@ When starting MOG, any existing project can be opened from the ”[Welcome Dialo
 
 <a id = "figure7"></a>
 
-![](../wiki/Images/1welcome.png)</br>
+![](../wiki/Images/1welcome.png)<br></br>
 *Figure 7: MOG welcome dialog with a list of recent projects.*
 
 When already using MOG, to close the current project and open another existing project:
@@ -95,7 +95,7 @@ When already using MOG, to close the current project and open another existing p
 
 <a id="figure8"></a>
 
-![](../wiki/Images/openprojInMOG.png)</br>
+![](../wiki/Images/openprojInMOG.png)<br></br>
 *Figure 8: Click on Open Project or Recent Project to open a new project.*
 
 ### 4.2.1 Troubleshooting opening projects
