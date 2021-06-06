@@ -2,7 +2,7 @@
 
 Users can execute their own R scripts using MOG. This allows access to numerous statistical libraries which R has. The user need to write their R scripts to use data from MOG. MOG provides a convenient way for users
 to select relevant features and samples and forward this data to an R script. The R script makes use of this API and uses the input data to perform the computations or visualizations.
-The R path can be set via MOG properties. See Section [11.2](){}.
+The R path can be set via MOG properties. See Section [11.2](Change-Project-Properties-and-MOG-Properties#112-mog-properties).
 
 # 10.1 R script format
 
