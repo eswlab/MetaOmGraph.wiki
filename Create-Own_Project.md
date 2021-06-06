@@ -37,10 +37,10 @@ missing values as 0 or some other number.
 7. CLICK OK.
 
 ### 9.2.2 The "Import Metadata" window
-If metadata file was provided in [step 3](#step3), a new window, ”[Import Metadata](#figure23)”, will be displayed ([Figure 23](#figure23)). This window displays a table which gives a preview of the metadata file selected. This window also shows basic summary of the metadata file by displaying:
-**Total Rows:** This is the total number of rows in the metadata file (excluding the first row, which is treated as the header).
-**Total Columns:** The total number of columns in the metadata file.
-**Extra Samples:** The number of sample IDs in the ”Sample ID column” of the metadata file that don’t match the sample IDs in the data file. These rows are ignored by MOG.
+If metadata file was provided in [step 3](#step3), a new window, ”[Import Metadata](#figure23)”, will be displayed ([Figure 23](#figure23)). This window displays a table which gives a preview of the metadata file selected. This window also shows basic summary of the metadata file by displaying:<br></br>
+**Total Rows:** This is the total number of rows in the metadata file (excluding the first row, which is treated as the header).<br></br>
+**Total Columns:** The total number of columns in the metadata file.<br></br>
+**Extra Samples:** The number of sample IDs in the ”Sample ID column” of the metadata file that don’t match the sample IDs in the data file. These rows are ignored by MOG.<br></br>
 **Missing Samples:** The number of sample IDs in the data that are missing from the ”Sample ID column” in the metadata file. MOG generates empty metadata for such samples.
 
 <a name="figure23"></a>
@@ -85,9 +85,9 @@ The above hypothetical structure would look like [Figure 25](#figure25).
 ![](../wiki/Images/hierarchy_column.png)<br></br>
 *Figure 25: An example hierarchy of metadata columns.*
 
-The [”Metadata Table to Tree”](#figure24) window is divided into three panes:left, center and right. Each panes displays different types of information about the metadata.
-**Left pane** Shows all headers (column names) in the metadata file as a list.
-**Center pane** Shows a user-built tree structure. Initially this tree is set to only one element, the ”Root”. The tree is built interactively by the user by dragging metadata headers from the left pane to the center pane.
+The [”Metadata Table to Tree”](#figure24) window is divided into three panes:left, center and right. Each panes displays different types of information about the metadata.<br></br>
+**Left pane** Shows all headers (column names) in the metadata file as a list.<br></br>
+**Center pane** Shows a user-built tree structure. Initially this tree is set to only one element, the ”Root”. The tree is built interactively by the user by dragging metadata headers from the left pane to the center pane.<br></br>
 **Right pane** Displays the tree structure in a hierarchical structure. This tree is generated once the ”preview” button is CLICKed, based on the tree structure built by the user in the center pane.
 
 To map the tabular metadata into a hierarchical tree structure, perform the following steps in the ”[Metadata Table to Tree](#figure24)”

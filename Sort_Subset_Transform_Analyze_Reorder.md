@@ -89,10 +89,10 @@ Samples in a project can be filtered-out *temporarily*. After filtering,
 the MOG Sample Metadata Tree and Sample Metadata Table will display only the included samples. All subsequent analysis will be limited to the included samples.
 
 To filter samples:
-1. ![](../wiki/Images/FilterSampleMenu.png)<br></br>In ["Sample Metadata Table pane"](Main-MOG-GUI#figure5) select "Edit$->$Filter$->$By Row" from the Menubar. There are four filter options:
+1. ![](../wiki/Images/FilterSampleMenu.png)<br></br>In ["Sample Metadata Table pane"](Main-MOG-GUI#figure5) select "Edit->Filter->By Row" from the Menubar. There are four filter options:
     1. **Filter Selected Rows**: Filters selected rows (samples) in the metadata table. The user can specify to either keep or remove samples from the current filter.
     2. **Filter Last Searched**: The most recently selected samples (highlighted due to the search operation) are shown. The user can specify to either keep or remove samples.
-    3. **Advance Filter**: This option will open the ["Advance Sample Filter"](#544-advance-sample-filter-window)" window (described below)from which users can interactively filter samples. **Note** the same ["Advance Sample Filter"](#544-advance-sample-filter-window) window can be accessed from the "Parent window's menubar" by CLICKing "Edit$->$Manage Samples".
+    3. **Advance Filter**: This option will open the ["Advance Sample Filter"](#544-advance-sample-filter-window)" window (described below)from which users can interactively filter samples. **Note** the same ["Advance Sample Filter"](#544-advance-sample-filter-window) window can be accessed from the "Parent window's menubar" by CLICKing "Edit->Manage Samples".
     4. **Reset**: This will reset the filter applied on the metadata and re-include all samples in the project.
 2.  Once a filter is applied to sample metadata the sample metadata table and sample metadata tree will reflect those changes.
 
