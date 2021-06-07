@@ -2,7 +2,7 @@
 
 The goal of differential expression analysis (DEA) is to identify features having different values across two groups of samples. MOG has five different tests to determine the statistical significance of fold-change values, each based on different assumptions. These tests help the user to identify which features are differentially-expressed. Selecting the most appropriate method and interpreting the results is up to the user.
 Perform a DEA:
-1. ![](../wiki/Images/DEAMenu.png)<br></br> From the parent window menubar, CLICK \"Tools $->$ Differential Expression Analysis $->$ Perform DEA\". This will open the "[Differential Expression Analysis](#81-differential-expression-analysis-window)" window.
+1. ![](../wiki/Images/DEAMenu.png)<br></br> From the parent window menubar, CLICK \"Tools -> Differential Expression Analysis -> Perform DEA\". This will open the "[Differential Expression Analysis](#81-differential-expression-analysis-window)" window.
 2. In the "[Differential Expression Analysis](#81-differential-expression-analysis-window)" window select two sample groups and a feature list. CLICK OK to start the analysis.
 3. The results will be displayed in a "[Differential Expression Analysis](#82-differential-expression-results-window)" window.
 

@@ -7,7 +7,7 @@ The "Analyze" button in the menubar of the ["Sample Metadata Table pane"](Main-M
 *Coexpression methods implemented in MOG:*
 **Pearson Correlation** detects the linear dependency between two variables X and Y.
 **Spearman Correlation** coefficient measures monotonic relationships between two variables X and Y.
-**Mutual Information** (MI) quantifies the amount of information shared between two random variables. MI for two discrete random variables $X$ and $Y$, having the joint probability p(x,y) and marginal probabilities p(x) and p(y) respectively, is defined as:
+**Mutual Information** (MI) quantifies the amount of information shared between two random variables. MI for two discrete random variables X and Y, having the joint probability p(x,y) and marginal probabilities p(x) and p(y) respectively, is defined as:
 ![](../wiki/Images/probabilityequation.png)
 
 ## 6.1 Correlation Between Features
