@@ -8,6 +8,6 @@ Two types of dimensionality reduction can be performed using MOG:
 
 ## 9.1 Principal Component Analysis (PCA)
 
-Principal component analysis is performed to reduce the dimensions of large data into a smaller one without losing much information. 
+PCA is one of the most widely used dimensionality reduction technique. The principal component analysis can be performed to reduce the dimensions of large data into a smaller one without losing much information. 
 
 ## 9.2 t-distributed stochastic neighbor embedding (t-SNE)
