@@ -1,6 +1,6 @@
 # 9 Dimensionality Reduction
 
-Reducing the high-dimensions of the features/genes into a low-dimensions is called the dimensionality reduction. MOG reduces the high-dimensional data to a 2-D (two-dimensional) data that still maintains most of the information in the original data.
+Reducing the high dimensions of the features/genes into low dimensions is called dimensionality reduction. MOG reduces the high-dimensional data to 2-D (two-dimensional) data that still maintains most of the information in the original data.
 
 Two types of dimensionality reduction can be performed using MOG:
   1. [Principal Component Analysis (PCA)](#91-principal-component-analysis-pca)
