@@ -153,9 +153,9 @@ Activates the default zoom tool. This will remove the selected samples panel att
 Once the samples are selected, the File menu can be used to export the samples to a text file/excel file (xlsx) or create a sample list for further processing.<br></br>
 ![](../wiki/Images/ScatterPlotSelectionFileMenu.png)
 
-1. **Export to text file**: Save the sample lists in the table to a text file
-2. **Export to xlsx**: Save the sample lists in the table to an excel file (xlsx)
-3. **Create list**: Create a [sample list](Visualizations#54-sample-lists), that can be further used for filtering.
+1. **Export to text file**: Save the sample lists in the table to a text file.
+2. **Export to xlsx**: Save the sample lists in the table to an excel file (xlsx).
+3. **Create list**: Create a [sample list](Sort_Subset_Transform_Analyze_Reorder#54-sample-lists), that can be further used for filtering.
 
 
 ## 7.4 Box Plot
