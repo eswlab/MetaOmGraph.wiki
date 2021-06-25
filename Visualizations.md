@@ -126,6 +126,37 @@ To create a scatter plot with selected features, perform the following steps:
 3. ![](../wiki/Images/splotDisp.png)<br></br>
    A new frame containing the scatter plot is displayed. Each color in the scatter plot compares the values for a different pair of features. In this example, the features are genes. The red dots compare the expression values of gene ATMG00640 (X-axis) and gene ATMG00520 (Y-axis) in each sample. The blue dots compare the values of gene ATMG00640 (X-axis) and gene ATMG00650 (Y-axis). The toolbar of the scatter plot is similar to that of the [line chart](#71-line-charts) thus a user can interact with the data and metadata in multiple ways.
 
+### 7.3.1 Create or Export Sample Lists
+
+In the scatter plot frame tool bar, select the ![]() tool, to display the below selection menu<br></br>.
+![](../wiki/Images/scatterPlotSelectionMenu.png)
+
+#### 7.3.2 Single Selection tool
+
+Activates the single selection tool, sample lists can be created or exported by performing the following steps:
+
+1. ![](../wiki/Gifs/ScatterPlotSingleSelection.gif) Draw a rectangle as shown in the gif over the interested region in the plot.
+2. In the table attached to the scatter plot, all the samples inside the rectangle are imported. Use the []() File menu to perform the desired operation.
+
+#### 7.3.3 Multi Selection tool
+
+Activates the multi selection tool, to draw multiple rectangle over many interested regions, the selected regions can be created as sample lists or exported by performing the following steps:
+
+1. ![](../wiki/Gifs/ScatterPlotMultiSelection.gif) Draw multiple rectangles as shown in the gif over many interested regions in the plot.
+**Note**: If multiple rectangles are intersected, the samples in the intersection regions are added only once.
+2. In the table attached to the scatter plot, all the samples inside the rectangle are imported. Use the []() File menu to perform the desired operation.
+
+#### 7.3.4 Zoom tool
+Activates the default zoom tool.
+
+#### 7.3.5 File menu
+Once the samples are selected, the File menu can be used to export the samples to a text file/excel file (xlsx) or create a sample list for further processing.
+![](../wiki/Images/ScatterPlotSelectionFileMenu.png)
+
+1. **Export to text file**: Save the sample lists in the table to a text file
+2. **Export to xlsx**: Save the sample lists in the table to an excel file (xlsx)
+3. **Create list**: Create a [sample list](), that can be further used for processing.
+
 
 ## 7.4 Box Plot
 

@@ -3,10 +3,10 @@
 Reducing the high dimensions of the features/genes into low dimensions is called dimensionality reduction. MOG reduces the high-dimensional data to 2-D (two-dimensional) data that still maintains most of the information in the original data.
 
 Two types of dimensionality reduction can be performed using MOG:
-  1. [Principal Component Analysis (PCA)](#91-principal-component-analysis-pca)
+  1. [Principal component analysis (PCA)](#91-principal-component-analysis-pca)
   2. [t-distributed stochastic neighbor embedding (t-SNE)](#92-t-distributed-stochastic-neighbor-embedding-t-sne)
 
-## 9.1 Principal Component Analysis (PCA)
+## 9.1 Principal component analysis (PCA)
 
 PCA is one of the most widely used dimensionality reduction technique. The principal component analysis can be performed to reduce the dimensions of large data into a smaller one without losing much information. 
 

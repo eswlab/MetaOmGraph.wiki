@@ -58,8 +58,8 @@ The lists can be manipulated in more complex ways (see [Feature Lists](Sort_Subs
 1. File: Export options for the metadata tables as .tsv file.
 2. Analyze: Analyze the data (sample-wise) in the .mog project. See [Sample Correlations](Coexpression-Analysis#63-correlation-between-samples).
 3. View: Plot the data (rows v columns). See [Visualizations](Visualizations#7-visualizations).
-4. Search: Opens the search dialog. The user can search the metadata using multiple queries; MOG highlights the matched results. See [Metadata search](Sort_Subset_Transform_Analyze_Reorder#54-search-or-filter-sample-metadata).
-5. Edit: Contains options for filtering and removing metadata. This allows the user to filter metadata based on text queries. (The metadata filter can be reversed). See [Metadata search](Sort_Subset_Transform_Analyze_Reorder#54-search-or-filter-sample-metadata) for details.
+4. Search: Opens the search dialog. The user can search the metadata using multiple queries; MOG highlights the matched results. See [Metadata search](Sort_Subset_Transform_Analyze_Reorder#55-search-or-filter-sample-metadata).
+5. Edit: Contains options for filtering and removing metadata. This allows the user to filter metadata based on text queries. (The metadata filter can be reversed). See [Metadata search](Sort_Subset_Transform_Analyze_Reorder#55-search-or-filter-sample-metadata) for details.
 6. Help: Opens the help page.
 
 <a id="figure6"></a>

@@ -68,8 +68,9 @@
 
  [5.3 Feature Lists](../wiki/Sort_Subset_Transform_Analyze_Reorder#53-Feature-Lists)
 
- [5.4 Search or Filter Sample MetaData](../wiki/Sort_Subset_Transform_Analyze_Reorder#54-Search-or-Filter-Sample-MetaData)
+ [5.4 Sample Lists](../wiki/Sort_Subset_Transform_Analyze_Reorder#54-Sample-Lists)
 
+ [5.5 Search or Filter Sample MetaData](../wiki/Sort_Subset_Transform_Analyze_Reorder#55-Search-or-Filter-Sample-MetaData)
 
 # 6. Coexpression Analysis
 
