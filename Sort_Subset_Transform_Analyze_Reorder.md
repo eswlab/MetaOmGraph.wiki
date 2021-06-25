@@ -36,7 +36,7 @@ Once you're done, CLICK \"Create\".
 
 1. ![](../wiki/Images/listcreateRES.png)<br></br>In the List Panel ( to left of the ["Feature MetaData Table"](Main-MOG-GUI#figure4)), select the list to be edited.
 2. ![](../wiki/Images/editList.png)<br></br>CLICK the "Edit List" Button.
-3. ![](../wiki/Images/createList.png)<br></br>A "Create New List" panel will be displayed. Using this panel, the list can be edited as describe in Step 3 of creating a new list. After editing the list CLICK OK to save the changes.
+3. ![](../wiki/Images/createNewListPanel.png)<br></br>A "Create New List" panel will be displayed. Using this panel, the list can be edited as describe in Step 3 of creating a new list. After editing the list CLICK OK to save the changes.
 
 ### 5.3.3 Delete a List
 
@@ -55,29 +55,29 @@ Similar to [feature lists](#53-feature-lists), sample lists can be created which
 
 ### 5.4.1 Create a New List
 
-1. ![](../wiki/Images/rowSelection.png)<br></br>From the ["Sample MetaData Table"](Main-MOG-GUI#figure4) select the rows to be included in the list. (This is just one way to make a list. Lists can also be created from the scatter plot, see [Section 7.3.1](Visualizations#731-Create-or-Export-Sample-Lists))
-2. ![](../wiki/Images/createList.png)<br></br>In the List Panel (to left of the ["Sample MetaData Table"](Main-MOG-GUI#figure4)), CLICK the **+** icon ("Create New List").
-3. ![](../wiki/Images/CreateNewListPanel.png)<br></br>A "Create New List" panel will be displayed. The table on the right ("In List") displays the samples of the new list; the table on the left ("Not In List") displays left-out samples. This panel allows a user to add or remove samples from the list. Users can search samples by CLICKing the "Search" button at top of each table.
+1. ![](../wiki/Images/SampleListNewList1.png)<br></br>From the ["Sample MetaData Table"](Main-MOG-GUI#figure6) select the rows to be included in the list. (This is just one way to make a list. Lists can also be created from the scatter plot, see [Section 7.3.1](Visualizations#731-Create-or-Export-Sample-Lists))
+2. ![](../wiki/Images/SampleListNewList2.png)<br></br>In the List Panel (to left of the ["Sample MetaData Table"](Main-MOG-GUI#figure6)), CLICK the **+** icon ("Create New List").
+3. ![](../wiki/Images/SampleListNewList3.png)<br></br>A "Create New List" panel will be displayed. The table on the right ("In List") displays the samples of the new list; the table on the left ("Not In List") displays left-out samples. This panel allows a user to add or remove samples from the list. Users can search samples by CLICKing the "Search" button at top of each table.
 Once you're done, CLICK \"Create\".
-4. ![](../wiki/Images/enterListName.png)<br></br>Enter a name and CLICK "OK" to save the list.
-5. ![](../wiki/Images/listcreateRES.png)<br></br>The new list will be added to the List Panel.
+4. ![](../wiki/Images/SampleListNewList4.png)<br></br>Enter a name and CLICK "OK" to save the list.
+5. ![](../wiki/Images/SampleListNewList5.png)<br></br>The new list will be added to the List Panel.
 
 ### 5.4.2 Edit a List
 
-1. ![](../wiki/Images/listcreateRES.png)<br></br>In the List Panel ( to left of the ["Sample MetaData Table"](Main-MOG-GUI#figure4)), select the list to be edited.
-2. ![](../wiki/Images/editList.png)<br></br>CLICK the "Edit List" Button.
-3. ![](../wiki/Images/createList.png)<br></br>A "Create New List" panel will be displayed. Using this panel, the list can be edited as describe in Step 3 of creating a new list. After editing the list CLICK OK to save the changes.
+1. ![](../wiki/Images/SampleListNewList5.png)<br></br>In the List Panel ( to left of the ["Sample MetaData Table"](Main-MOG-GUI#figure6)), select the list to be edited.
+2. ![](../wiki/Images/SampleListEditList2.png)<br></br>CLICK the "Edit List" Button.
+3. ![](../wiki/Images/SampleListNewList3.png)<br></br>A "Create New List" panel will be displayed. Using this panel, the list can be edited as describe in Step 3 of creating a new list. After editing the list CLICK OK to save the changes.
 
 ### 5.4.3 Delete a List
 
-1. ![](../wiki/Images/listcreateRES.png)<br></br>In the list panel (left of ["Sample MetaData Table"](Main-MOG-GUI#figure4)), select the list to be deleted.
-2. ![](../wiki/Images/deleteList.png)<br></br>CLICK the **-** icon ("Delete List") and CLICK "OK" when asked for confirmation.
+1. ![](../wiki/Images/SampleListNewList5.png)<br></br>In the list panel (left of ["Sample MetaData Table"](Main-MOG-GUI#figure6)), select the list to be deleted.
+2. ![](../wiki/Images/SampleListDeleteList1.png)<br></br>CLICK the **-** icon ("Delete List") and CLICK "OK" when asked for confirmation.
 
 ### 5.4.4 Renaming List
 
 To rename an existing list perform the following steps:
-1. ![](../wiki/Images/listcreateRES.png)<br></br>In the list panel located in the left of "[Sample Metadata](Main-MOG-GUI#figure4)" pane, select the list to be renamed (mylist in this example).
-2. ![](../wiki/Images/renameList.png)<br></br>CLICK the "Rename List" icon and enter a new name.
+1. ![](../wiki/Images/SampleListNewList5.png)<br></br>In the list panel located in the left of "[Sample Metadata](Main-MOG-GUI#figure6)" pane, select the list to be renamed (mylist in this example).
+2. ![](../wiki/Images/SampleListRenameList2.png)<br></br>CLICK the "Rename List" icon and enter a new name.
 
 ## 5.5 Search or Filter Sample Metadata
 
@@ -132,7 +132,7 @@ Sample Filtering can be done in two ways.
 
 #### 5.5.3.2 From Sample Lists
 
-1. Select all the rows that needs to be included. [Create a sample list](#541-create-a-new-list), Ignore this step if the list is already created.
+1. Select all the rows that needs to be included and [create a sample list](#541-create-a-new-list). Ignore this step if the list is already created.
 2. Double CLICK on the sample list to include all the samples in that list and exclude other samples. 
 
 ### 5.5.4 Advance Sample Filter Window
