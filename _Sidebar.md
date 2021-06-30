@@ -15,13 +15,15 @@
 
 [8. Differential Expression Analysis](Differential-Expression-Analysis)
 
-[9. Create Your Own Projects](Create-Own_Project)
+[9. Dimensionality Reduction](Dimensionality_Reduction)
 
-[10. Interface to R](Interface-to-R)
+[10. Create Your Own Projects](Create-Own_Project)
 
-[11. Change Project Properties and MOG Properties](Change-Project-Properties-and-MOG-Properties) 
+[11. Interface to R](Interface-to-R)
 
-[12. Reproducibility](Reproducibility)
+[12. Change Project Properties and MOG Properties](Change-Project-Properties-and-MOG-Properties) 
+
+[13. Reproducibility](Reproducibility)
 
 
 # 1. Introduction
@@ -112,26 +114,26 @@
  [9.2 t-distributed stochastic neighbor embedding (t-SNE)](Dimensionality_Reduction#91-t-distributed-stochastic-neighbor-embedding-(t-SNE))
  
 
-# 9. Create Your Own Projects
+# 10. Create Your Own Projects
 
- [9.1 Input format](../wiki/Create-Own_Project#91-input-format)
+ [10.1 Input format](../wiki/Create-Own_Project#101-input-format)
 
- [9.2 Start a new project](../wiki/Create-Own_Project#92-start-a-new-project)
-
-
-# 10. Interface to R
-
- [10.1 R script Format](../wiki/Interface-to-R#101-r-script-format)
+ [10.2 Start a new project](../wiki/Create-Own_Project#102-start-a-new-project)
 
 
-# 11. Change Project Properties and MOG Properties
+# 11. Interface to R
 
- [11.1 Projects Properties](../wiki/Change-Project-Properties-and-MOG-Properties#111-project-properties)
-
- [11.2 MOG properties](../wiki/Change-Project-Properties-and-MOG-Properties#112-mog-properties)
+ [11.1 R script Format](../wiki/Interface-to-R#111-r-script-format)
 
 
-# 12. Reproducibility
+# 12. Change Project Properties and MOG Properties
+
+ [12.1 Projects Properties](../wiki/Change-Project-Properties-and-MOG-Properties#121-project-properties)
+
+ [12.2 MOG properties](../wiki/Change-Project-Properties-and-MOG-Properties#122-mog-properties)
+
+
+# 13. Reproducibility
 
 
 

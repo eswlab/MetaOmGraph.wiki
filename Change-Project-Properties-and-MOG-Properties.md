@@ -1,4 +1,4 @@
-# 11 Change Project Properties and MOG Properties
+# 12 Change Project Properties and MOG Properties
 
 A user can change the behaviour and appearance of MOG and tweak parameters according to her/his requirements. Two types of properties can be altered: project properties and MOG properties. Each can be
 accessed from the parent window's upper menubar: \"Edit ->Properties\" (Figure [28](#figure28)).
@@ -8,7 +8,7 @@ accessed from the parent window's upper menubar: \"Edit ->Properties\" (Figure [
 ![](../wiki/Images/Properties.png)<br></br>
 *Figure 28: Properties Window.*
 
-## 11.1 Project properties
+## 12.1 Project properties
 
 Project properties are specific for a given *project* and are saved with that project file.
 
@@ -23,11 +23,11 @@ From the Properties Window (Figure [28](#figure28)) a user can change text on vi
     **Number of Threads**: The number of threads used in multi-threading operations. To utilize maximum CPU, enter a higher value. The maximum value depends on the processor, we recommend a number equal to the number of cores in your processor, e.g., for a quad-core processor choose 4.<br></br>
     **Default Replicate Group**: Chooses the default replicate column using information in the sample describing the samples. The user can override the default and select the parameters to designate the replicate groups (see [Replicate Column](Sort_Subset_Transform_Analyze_Reorder#51-choosing-the-replicate-column)).
 
-## 11.2 MOG properties
+## 12.2 MOG properties
 
 MOG properties are central to MOG and are saved in a binary file named **\"metaomgraph.prefs\"**. This file is created when MOG is executed for the first time, and is updated when modified by the MOG user. If this file is deleted, a new file is created with default settings.
 The following MOG properties can be changed from the Properties Window (Figure [28](#figure28)).
-1. "R path" lets the user set a path to R which can be used with MOG (see Section [10](Interface-to-R)). This opens a new dialog where user can enter the Path to R. If an R path is not defined by the user, MOG automatically detects the default path based on the operating system.<br></br>
+1. "R path" lets the user set a path to R which can be used with MOG (see Section [11](Interface-to-R)). This opens a new dialog where user can enter the Path to R. If an R path is not defined by the user, MOG automatically detects the default path based on the operating system.<br></br>
    ![](../wiki/Images/RPathDialog.png)<br></br>
     **Path to Rscript.exe** is the path to R executable which is used to execute R scripts.<br></br>
     **Path to folder containing R Scripts** is the path to a directory which contains scripts to be used with MOG. This parameter is optional; it is not required to execute R scripts.

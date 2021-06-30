@@ -1,9 +1,9 @@
 
-# 9 Create Your Own Projects
+# 10 Create Your Own Projects
 
 How to create, save, and open new MOG projects. This section describes the required format for MOG input data, and details the MOG GUI to create projects and interact with the project data.
 
-## 9.1 Input format
+## 10.1 Input format
 
 <a id = "figure23"></a>
 
@@ -15,9 +15,9 @@ Both data and metadata files should be in a specific delimited format (see [Figu
 A metadata file should be a delimited text file with rows as samples and columns as metadata attributes. It is a matrix of S rows by M columns ([Figure 23](#figure23)). Each row in the sample metadata file corresponds to a sample in the expression data file. The M columns are the metadata attributes of each experimental analysis (e.g., run for RNA-Seq data, chip for microarray data). A column, in the metadata file, contains the unique sample IDs that link to the columns in the data matrix. This column is referred to as the **sample id column** in MOG. If samples are missing from metadata file, MOG handles the missing information by producing an empty metadata row.
 
 
-## 9.2 Start a new project
+## 10.2 Start a new project
 
-### 9.2.1 The "Create New Project" dialog
+### 10.2.1 The "Create New Project" dialog
 To start a new MOG project from the welcome dialog, follow the following steps:
 <a name="Figure24"></a> 
 
@@ -30,13 +30,13 @@ this option will create another dialog titled ”[Create New Project](#figure24)
 <a id = "step3"></a>
 
 3. (Optional) In the [”Create New Project”](#figure24) dialog CLICK the ”Browse” button next to ”Metadata” to locate the metadata file.
-4. Under the ”Feature Metadata Columns” section, enter the number of [feature metadata columns](#91-input-format) present in the data file (see Section [9.1](#91-input-format)).
+4. Under the ”Feature Metadata Columns” section, enter the number of [feature metadata columns](#101-input-format) present in the data file (see Section [10.1](#101-input-format)).
 5. In the delimiter section select the correct delimiter for the data and the metadata files.
 6. If the data file contain missing values choose an option to either skip the rows with missing values or treat the
 missing values as 0 or some other number.
 7. CLICK OK.
 
-### 9.2.2 The "Import Metadata" window
+### 10.2.2 The "Import Metadata" window
 If metadata file was provided in [step 3](#step3), a new window, ”[Import Metadata](#figure25)”, will be displayed ([Figure 25](#figure25)). This window displays a table which gives a preview of the metadata file selected. This window also shows basic summary of the metadata file by displaying:<br></br>
 **Total Rows:** This is the total number of rows in the metadata file (excluding the first row, which is treated as the header).<br></br>
 **Total Columns:** The total number of columns in the metadata file.<br></br>
@@ -60,7 +60,7 @@ If the data in the preview looks OK then proceed with the metadata import step. 
 <a id="step2"></a>
 2. CLICK ”Next” located in the bottom most panel.
 
-### 9.2.3 The "Metadata Table to Tree" window
+### 10.2.3 The "Metadata Table to Tree" window
 After CLICKing ”Next” in [step 2](#step2) ”[Import Metadata](#figure25)” window will close and a new window ”[Metadata Table to Tree](#figure26)” will
 appear. This window provides and interface to interactively map the tabular metadata into a hierarchical tree structure.<br></br>
 To enable MOG to read the sample metadata, the user maps the sample metadata columns to a hierarchical structure which organizes the tabular data into a tree-like structure. A hierarchical view of the sample metadata can efficiently

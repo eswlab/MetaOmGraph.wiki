@@ -12,9 +12,9 @@ PCA is one of the most widely used unsupervised linear dimensionality reduction 
 All the [scatter plot](Visualizations#73-scatter-plot) operations can be performed on the PCA scatter plot.
 
 PCA can be performed in MOG with the following steps:
-1. ![](../wiki/Images/SampleListNewList1.png)</br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6), select the required rows (each row represents a sample) in a list.
-2. ![](../wiki/Images/PCAAnalyzeMenu.png)</br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) menubar, select the "Analyze" option and choose the "Compute PCA" option to open up the Compute PCA dialog.
-3. ![](../wiki/Images/PCASelection.png)</br> The compute PCA dialog has the following options:
+1. ![](../wiki/Images/SampleListNewList1.png)<br></br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6), select the required rows (each row represents a sample) in a list.
+2. ![](../wiki/Images/PCAAnalyzeMenu.png)<br></br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) menubar, select the "Analyze" option and choose the "Compute PCA" option to open up the Compute PCA dialog.
+3. ![](../wiki/Images/PCASelection.png)<br></br> The compute PCA dialog has the following options:
    1. **Gene List**: From the ["Gene/Feature list"](Sort_Subset_Transform_Analyze_Reorder#53-feature-lists), select the interested feature list to reduce its dimensions.
    2. **Normalize data (Mean center)**: Select the check box to normalize the data, i.e., adjust each feature to have zero mean.
 4. Click Ok to perform and display the PCA scatter plot.
@@ -29,9 +29,9 @@ PCA can be performed in MOG with the following steps:
 t-SNE is based on Stochastic Neighbor Embedding. It is an unsupervised non-linear dimensionality reduction and data visualization technique. MOG uses the Barnes-Hut version of t-SNE. Similar to [PCA](#91-principal-component-analysis-pca), t-SNE generates a [scatter plot](Visualizations#73-scatter-plot).
 
 t-SNE dimensionality reduction can be performed in MOG with the following steps:
-1. ![](../wiki/Images/SampleListNewList1.png)</br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6), select the required rows (each row represents a sample) in a list.
-2. ![](../wiki/Images/tsneAnalyzeMenu.png)</br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) menubar, select the "Analyze" option and choose the "Compute t-SNE" option to open up the Compute t-SNE dialog.
-3. ![](../wiki/Images/tsneSelection.png)</br> The compute t-SNE dialog has the following options:
+1. ![](../wiki/Images/SampleListNewList1.png)<br></br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6), select the required rows (each row represents a sample) in a list.
+2. ![](../wiki/Images/tsneAnalyzeMenu.png)<br></br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) menubar, select the "Analyze" option and choose the "Compute t-SNE" option to open up the Compute t-SNE dialog.
+3. ![](../wiki/Images/tsneSelection.png)<br></br> The compute t-SNE dialog has the following options:
    1. **Gene List**: From the ["Gene/Feature list"](Sort_Subset_Transform_Analyze_Reorder#53-feature-lists), select the interested feature list to reduce its dimensions.
    2. **Perplexity**: It is a guess about the number of close/nearest neighbors each sample has. The typical values of perplexity range between 5 and 50. Different values can result in significantly different results.
    3. **Maximum Iterations**: Maximum number of iterations the t-SNE algorithm should run over the data.
