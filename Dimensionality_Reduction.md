@@ -12,9 +12,9 @@ PCA is one of the most widely used dimensionality reduction techniques. The prin
 All the [scatter plot](Visualizations#73-scatter-plot) operations can be performed on the PCA scatter plot.
 
 PCA can be performed in MOG with the following steps:
-1. ![](../wiki/Images/SampleListNewList1.png) In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6), select the required rows (each row represents a sample) in a list.
-2. ![](../wiki/Images/PCAAnalyzeMenu.png) In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) menubar, select the "Analyze" option and choose the "Compute PCA" option to open up the Compute PCA dialog.
-3. ![](../wiki/Images/PCASelection.png) The compute PCA dialog has the following options:
+1. ![](../wiki/Images/SampleListNewList1.png)</br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6), select the required rows (each row represents a sample) in a list.
+2. ![](../wiki/Images/PCAAnalyzeMenu.png)</br> In the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) menubar, select the "Analyze" option and choose the "Compute PCA" option to open up the Compute PCA dialog.
+3. ![](../wiki/Images/PCASelection.png)</br> The compute PCA dialog has the following options:
    1. **Gene List**: From the ["Gene/Feature list"](Sort_Subset_Transform_Analyze_Reorder#53-feature-lists), select the interested feature list to reduce its dimensions.
    2. **Normalize data (Mean center)**: Select the check box to normalize the data i.e., to adjust each feature to have zero mean.
 4. Click Ok to perform and display the PCA scatter plot.
