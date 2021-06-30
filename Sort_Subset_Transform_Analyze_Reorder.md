@@ -7,7 +7,7 @@ MOG links the two data components virtually upon parsing the data and metadata f
 
 ## 5.1 Choosing the Replicate Column
 
-MOG keeps a variable called \"Replicate column\" which stores a chosen factor (or column), from the sample metadata, by the user. This column is then used in plotting average values (by averaging over the replicates) or for defining blocks for the permutation test. By default, the replicate column is chosen to be the one which is at the topmost level in the hierarchical structure defined by the user (see section [Metadata Table To Tree](Create-Own_Project#923-the-metadata-table-to-tree-window)). A replicate column could be changed via the [properties panel](Change-Project-Properties-and-MOG-Properties#figure26) .
+MOG keeps a variable called \"Replicate column\" which stores a chosen factor (or column), from the sample metadata, by the user. This column is then used in plotting average values (by averaging over the replicates) or for defining blocks for the permutation test. By default, the replicate column is chosen to be the one which is at the topmost level in the hierarchical structure defined by the user (see section [Metadata Table To Tree](Create-Own_Project#923-the-metadata-table-to-tree-window)). A replicate column could be changed via the [properties panel](Change-Project-Properties-and-MOG-Properties#figure28) .
 
 ## 5.2 Transform Data
 

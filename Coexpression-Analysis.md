@@ -31,7 +31,7 @@ MOG applies a permutation test to compute the p-values for correlations. MOG use
 <a id="algorithm1"></a>
 
 ![](../wiki/Images/algorithm1.png)<br></br>
-For permutation (8 ([Algorithm 1](#algorithm1))) the user can select blocks to permute the data, such that the data in the blocks are exchangeable under the null hypothesis. The blocks are determined by the experimental design. For, example if the metadata is structured in the tree of [Figure 25](Create-Own_Project#figure25), the user may choose to permute data only within samples. MOG keeps a variable called "Replicate column" which stores a chosen factor, from the sample metadata, by the user (see Section [5.1](Sort_Subset_Transform_Analyze_Reorder#51-choosing-the-replicate-column)).
+For permutation (8 ([Algorithm 1](#algorithm1))) the user can select blocks to permute the data, such that the data in the blocks are exchangeable under the null hypothesis. The blocks are determined by the experimental design. For, example if the metadata is structured in the tree of [Figure 27](Create-Own_Project#figure27), the user may choose to permute data only within samples. MOG keeps a variable called "Replicate column" which stores a chosen factor, from the sample metadata, by the user (see Section [5.1](Sort_Subset_Transform_Analyze_Reorder#51-choosing-the-replicate-column)).
 
 ## 6.2 Correlation Matrices
 

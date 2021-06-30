@@ -21,7 +21,7 @@ Click on an existing .mog project; MOG will import the data and metadata and cre
 
 The ”[Feature Metadata](#figure4)” pane in the ”[Main MetaOmGraph](#figure3)” window lets a user search or select features (genes in this example), and make feature lists (leaf DWN and leaf UP in this example).
 
-**Feature Metadata Table** Displays the [unique ID for each feature](#figure21) (required) and [metadata about each feature](#figure21) (optional). Users can use select or search features of interest in the table based on its metadata; these features can be analyzed or visualized.
+**Feature Metadata Table** Displays the [unique ID for each feature](#figure23) (required) and [metadata about each feature](#figure23) (optional). Users can use select or search features of interest in the table based on its metadata; these features can be analyzed or visualized.
 
 **Menubar** The menubar directly above the ”Feature Metadata” table provides options to screen features, analyze the data, visualize the data, save and search. Options are:
 1. ![](../wiki/Images/chart_line.png) Plot: Reveals options to visualize the feature data across the samples.

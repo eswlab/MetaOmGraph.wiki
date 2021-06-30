@@ -103,6 +103,13 @@
  [8.1 Differential Expression Analysis Window](../wiki/Differential-Expression-Analysis#81-differential-expression-analysis-window)
 
  [8.2 Differential Expression Results Window](../wiki/Differential-Expression-Analysis#82-differential-expression-results-window)
+
+
+# 9. Dimensionality Reduction
+ 
+ [9.1 Principal component analysis (PCA)](Dimensionality_Reduction#91-principal-component-analysis-(-pca-))
+
+ [9.2 t-distributed stochastic neighbor embedding (t-SNE)](Dimensionality_Reduction#91-t-distributed-stochastic-neighbor-embedding-(t-SNE))
  
 
 # 9. Create Your Own Projects
