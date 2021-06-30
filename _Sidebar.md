@@ -109,9 +109,9 @@
 
 # 9. Dimensionality Reduction
  
- [9.1 Principal component analysis (PCA)](Dimensionality_Reduction#91-principal-component-analysis-(-pca-))
+ [9.1 Principal component analysis (PCA)](Dimensionality_Reduction#91-principal-component-analysis-pca)
 
- [9.2 t-distributed stochastic neighbor embedding (t-SNE)](Dimensionality_Reduction#91-t-distributed-stochastic-neighbor-embedding-(t-SNE))
+ [9.2 t-distributed stochastic neighbor embedding (t-SNE)](Dimensionality_Reduction#91-t-distributed-stochastic-neighbor-embedding-t-SNE)
  
 
 # 10. Create Your Own Projects
