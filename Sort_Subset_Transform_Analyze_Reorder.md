@@ -85,7 +85,7 @@ The search and filter operations allow the user to choose or exclude samples for
 
 ### 5.5.1 Search Sample Metadata
 
-MOG allows a user to search the sample metadata using queries constructed via the "Metadata Search" panel [5.5.2(#552-Metadata-Search-Panel). This panel allows a user to interactively create complex search queries by combining simple queries.
+MOG allows a user to search the sample metadata using queries constructed via the "Metadata Search" panel [5.5.2](#552-Metadata-Search-Panel). This panel allows a user to interactively create complex search queries by combining simple queries.
 
 To search metadata:
 1. ![](../wiki/Images/metadataSearch.png)<br></br>From the ["Sample Metadata Table pane"](Main-MOG-GUI#figure6) or ["Sample Metadata Tree"](Main-MOG-GUI#figure5) pane select "Search" from the menubar.
