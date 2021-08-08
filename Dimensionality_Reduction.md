@@ -34,7 +34,7 @@ t-SNE dimensionality reduction can be performed in MOG with the following steps:
 3. ![](../wiki/Images/tsneSelection.png)<br></br> The compute t-SNE dialog has the following options:
    1. **Gene List**: From the ["Gene/Feature list"](Sort_Subset_Transform_Analyze_Reorder#53-feature-lists), select the interested feature list to reduce its dimensions.
    2. **Perplexity**: It is a guess about the number of close/nearest neighbors each sample has. The typical values of perplexity range between 5 and 50. Different values can result in significantly different results.
-**Note**: If the selected gene/feature list contains very few genes, you may want to give a small perplexity as well (sometimes maybe 1 for 15-20 genes/features).
+**Note**: If the selected gene/feature list contains very few genes, you may have to give a small perplexity value(sometimes maybe 1 for 15-20 genes/features). The default or large perplexity value results in an error "Perplexity too large".
    3. **Maximum Iterations**: Maximum number of iterations the t-SNE algorithm should run over the data.
    4. **Theta**: Used to determine the summary node within a cluster. This parameter is used only in Barnes-Hut t-SNE version, which is implemented in MOG. A value less than 0.2 increases the computation time, and more than 0.8 typically increases error.
    5. **Use PCA**: If the number of features is high, It is highly recommended to check this parameter. It reduces the initial dimensions using PCA and then uses those reduced dimensions in t-SNE to improve the computation time.
