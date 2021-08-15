@@ -37,10 +37,12 @@ Multiple conflicting Java versions in MAC can create errors in starting MOG. To 
 
 1. Open the terminal window (Press 'cmd' + 'space' to open spotlight search and type terminal, and press 'enter')
 2. Copy paste the below commands in the terminal to remove all the Java versions:
+   ```
    sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin 
    sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane 
    sudo rm -rf /Library/Application\ Support/Oracle/Java/
    sudo rm -rf /Library/Java/JavaVirtualMachines
+   ```
 3. Go to https://java.com/en/ to download and Install Java.
 4. MOG should now start without any problems.
 
