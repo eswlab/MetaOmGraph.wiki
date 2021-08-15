@@ -212,3 +212,17 @@ To plot a correlation histogram:
 
 2.  ![](../wiki/Images/corrhistDisp.png)<br></br> 
     A correlation histogram plot is displayed in a new window. This correlation histogram shows the distribution of pairwise Spearman correlation values for a user-selected gene compared to all other genes. Bin size is 10.
+
+
+## 7.8 Heat Map
+A heat map visualizes the gene expressions across a given set of samples. The color intensity in the heat map represents the changes in expression values.
+
+To plot a heat map:
+
+1. ![](../wiki/Images/rowSelection.png)<br></br> 
+   In the ["Feature metadata" pane](Main-MOG-GUI#figure4) , select rows to plot the in the chart. **Note** Selecting too many rows may slow down the performance of MOG.
+2. ![](../wiki/Images/selectheatmap.png)<br></br>
+   In the menubar located at the top in the ["Feature metadata" pane](Main-MOG-GUI#figure7.8.1), CLICK Plot -->Selected Rows -->HeatMap.
+3. ![](../wiki/Images/heatMap.png)<br></br>
+   A heat map is displayed in a new window. The features are on the rows and the samples are on the columns. The toolbar of the scatter plot is contains tools to enable a user to interact with the data and metadata in multiple ways
+
