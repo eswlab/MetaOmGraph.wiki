@@ -223,6 +223,6 @@ To plot a heat map:
    In the ["Feature metadata" pane](Main-MOG-GUI#figure4) , select rows to plot the in the chart. **Note** Selecting too many rows may slow down the performance of MOG.
 2. ![](../wiki/Images/selectheatmap.png)<br></br>
    In the menubar located at the top in the ["Feature metadata" pane](Main-MOG-GUI#figure7.8.1), CLICK Plot -->Selected Rows -->HeatMap.
-3. ![](../wiki/Images/heatMap.png)<br></br>
-   A heat map is displayed in a new window. The features are on the rows and the samples are on the columns. The toolbar of the scatter plot is contains tools to enable a user to interact with the data and metadata in multiple ways
+3. ![](../wiki/Images/heatmap.png)<br></br>
+   A heat map is displayed in a new window. The features are on the rows and the samples are on the columns. The toolbar of the heat map contains tools to enable a user to interact with the data and metadata in multiple ways
 
