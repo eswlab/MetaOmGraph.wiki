@@ -28,3 +28,28 @@ After starting MOG correctly, MOG’s welcome dialog will be displayed on the sc
 
 ![welcome image](../wiki/Images/welcomEmpty.png)<br></br>
 *Figure 2: MOG welcome dialog*
+
+
+## 2.5 Trobleshooting
+
+### 2.5.1 Cannot Start MOG on MAC
+Multiple conflicting Java versions in MAC can create errors in starting MOG. To resolve this, follow the below steps:
+
+1. Open the terminal window (Press 'cmd' + 'space' to open spotlight search and type terminal, and press 'enter')
+2. Copy paste the below commands in the terminal to remove all the Java versions:
+   sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin 
+   sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane 
+   sudo rm -rf /Library/Application\ Support/Oracle/Java/
+   sudo rm -rf /Library/Java/JavaVirtualMachines
+3. Go to https://java.com/en/ to download and Install Java.
+4. MOG should now start without any problems.
+
+### 2.5.2 Not enough Memory error when performing a few operations:
+With large data sets, more memory is needed for a few opeartions like PCA, t-SNE e.t.c, it is advised to run the MOG with more memory from the command line in windows and terminal in MAC using the command:
+
+1. Open command prompt in windows and terminal in MAC.
+2. Point to the directory where MOG is present in the command prompt/terminal
+3. Run the command: **java -Xms4g -Xmx6g -jar mog-1.8.2.jar**
+mog-1.8.2.jar is the mog file, If you changed the file to a different name, give that file name instead of this.
+-Xms4g -Xmx6g: -Xms sets the initial memory and -Xmx sets the maximum memory.
+4g represents 4 GB of initial memory, 6g represents 6 GB of maximum memory. 
