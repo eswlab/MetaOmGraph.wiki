@@ -43,15 +43,16 @@ Multiple conflicting Java versions in MAC can create errors in starting MOG. To 
    sudo rm -rf /Library/Application\ Support/Oracle/Java/
    sudo rm -rf /Library/Java/JavaVirtualMachines
    ```
-3. Go to https://java.com/en/ to download and Install Java.
+3. Go to https://java.com/en/ to download and install Java.
 4. MOG should now start without any problems.
 
 ### 2.5.2 Not enough Memory error when performing a few operations:
-With large data sets, more memory is needed for a few opeartions like PCA, t-SNE e.t.c, it is advised to run the MOG with more memory from the command line in windows and terminal in MAC using the command:
+With large data sets, more memory is needed for a few operations like PCA, t-SNE e.t.c, it is advised to run the MOG with more memory from the command line in windows and terminal in MAC using the command:
 
 1. Open command prompt in windows and terminal in MAC.
 2. Point to the directory where MOG is present in the command prompt/terminal
 3. Run the command: **java -Xms4g -Xmx6g -jar mog-1.8.2.jar**
+
 mog-1.8.2.jar is the mog file, If you changed the file to a different name, give that file name instead of this.
 -Xms4g -Xmx6g: -Xms sets the initial memory and -Xmx sets the maximum memory.
 4g represents 4 GB of initial memory, 6g represents 6 GB of maximum memory. 
