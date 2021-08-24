@@ -48,7 +48,8 @@
  [2.3 Download a pre-compiled project](../wiki/Basics#23-Download-a-pre-compiled-project)
 
  [2.4 Start MetaOmGraph](../wiki/Basics#24-Start-MetaOmGraph)
-
+ 
+ [2.5 Troubleshooting](../wiki/Basics##25-troubleshooting)
 
  # 3. Open a Project
 
