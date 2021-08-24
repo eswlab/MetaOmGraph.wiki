@@ -5,7 +5,7 @@
 + Windows 10/8.x/7
 + Mac
 + Linux
-#### Recomended Minimum Hardware
+#### Recommended Minimum Hardware
 + 1.3GHz or faster processor
 + 2 GB RAM or greater
 + 1024*768 screen resolution
@@ -16,8 +16,8 @@
 ## 2.2 Download MOG
 MOG is freely available to download from http://metnetweb.gdcb.iastate.edu/MetNet_MetaOmGraph.htm. Click the download button, and then download the .zip file. Unzip the downloaded file to get a .jar file, this is the MOG program. MOG’s source code is available at https://github.com/urmi-21/MetaOmGraph/.
 
-## 2.3 Download a pre-compiled project
-**It’s a lot easier to get started with an existing project**. So select a ready-to-go project from MOG the same page that you download MOG from (http://metnetweb.gdcb.iastate.edu/MetNet_MetaOmGraph.htm), there are several pre-compiled MOG projects to choose from. These are vetted projects, most containing public transcriptomics data of thousands of samples of RNA-Seq (from NCBI-SRA) or Affymetrix, and their metadata. Because we must rely on existing metadata downloaded from NCBI-SRA the information about each sample is only as accurate and comprehensive as what the researchers entered when they submitted the project. http://metnetweb.gdcb.iastate.edu/MetNet_MetaOmGraph.htm and download it. 
+## 2.3 Use a pre-compiled project
+**It’s a lot easier to get started with an existing project**. So select and download a ready-to-go project from MOG [the same page that you download MOG from (http://metnetweb.gdcb.iastate.edu/MetNet_MetaOmGraph.htm)], there are several pre-compiled MOG projects to choose from. These are vetted projects, most containing public transcriptomics data of thousands of samples of RNA-Seq (from NCBI-SRA) or Affymetrix, and the sample metadata. Because we must rely on existing metadata we download from NCBI-SRA, the information about each sample is only as accurate and comprehensive as what the researchers entered. http://metnetweb.gdcb.iastate.edu/MetNet_MetaOmGraph.htm and download it. 
 
 **IMPORTANT: Keep each of the three project files (the .mog file, the metadata file, and the data file) in the same directory [folder]** (It is OK to add other files to the folder). 
 
@@ -32,9 +32,9 @@ After starting MOG correctly, MOG’s welcome dialog will be displayed on the sc
 *Figure 2: MOG welcome dialog*
 
 
-## 2.5 Troubleshooting
+## 2.5 Troubleshooting.  @Sumanth Reddy this doesn't show up as a link
 
-### 2.5.1 Cannot Start MOG on MAC
+### 2.5.1 Cannot Start MOG on a MAC
 Multiple conflicting Java versions on a MAC can create errors when starting MOG. To resolve this, you may need to remove all but the most recent Java versions.  Follow the below steps:
 
 1. Open the terminal window (Press 'cmd' + 'space' to open spotlight search and type terminal, and press 'enter')
