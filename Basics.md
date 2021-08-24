@@ -32,7 +32,7 @@ After starting MOG correctly, MOG’s welcome dialog will be displayed on the sc
 *Figure 2: MOG welcome dialog*
 
 
-## 2.5 Troubleshooting.  @Sumanth Reddy this doesn't show up as a link
+## 2.5 Troubleshooting
 
 ### 2.5.1 Cannot Start MOG on a MAC
 Multiple conflicting Java versions on a MAC can create errors when starting MOG. To resolve this, you may need to remove all but the most recent Java versions.  Follow the below steps:
