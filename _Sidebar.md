@@ -49,7 +49,7 @@
 
  [2.4 Start MetaOmGraph](../wiki/Basics#24-Start-MetaOmGraph)
 
- [2.5 Run MetaOmGraph by providing more memory(RAM)](../wiki/Basics#25-Run-MetaOmGraph-by-providing-more-memory(RAM))
+ [2.5 Run MetaOmGraph by providing more memory(RAM)](../wiki/Basics#25-run-metaomgraph-by-providing-more-memoryram)
  
  [2.6 Troubleshooting](../wiki/Basics#26-troubleshooting)
 

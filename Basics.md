@@ -56,7 +56,7 @@ mog-1.8.2.jar is the mog file, If you changed the file to a different name, give
 Once the powershell is installed, double click on the "Mog_RunProvidingMoreMemory.ps1" file. It will prompt to enter the minimum and maximum memory(RAM) that you want to provide to MOG and MOG will start.
 
 #### 2.5.2.2 Mac OS
-Verify that the powershell is installed correctly or not by typing **"pwsh"** in the terminal. If it is installed properly, you can find "*PS*" prepended to the line in the terminal like : *PS /Users/xxxxx*. Now, navigate to the MOG directory in the terminal using "cd" command or Copy the mog folder to the known location/directory and use "cd" to point the command line/terminal to the MOG jar file location/directory. Once you are in the mog folder, type "Mog_RunProvidingMoreMemory.ps1" in the terminal and it will prompt to enter the minimum and maximum memory(RAM) that you want to provide to MOG and MOG will start.
+Verify that the powershell is installed correctly or not by typing **"pwsh"** in the terminal. If it is installed properly, you can find "*PS*" prepended to the line in the terminal like : *PS  /Users/xxxxx*. Now, navigate to the MOG directory in the terminal using "cd" command or Copy the mog folder to the known location/directory and use "cd" to point the command line/terminal to the MOG jar file location/directory. Once you are in the mog folder, type "Mog_RunProvidingMoreMemory.ps1" in the terminal and it will prompt to enter the minimum and maximum memory(RAM) that you want to provide to MOG and MOG will start.
 
 ## 2.6 Trobleshooting
 
