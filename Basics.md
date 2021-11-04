@@ -31,11 +31,37 @@ After starting MOG correctly, MOG’s welcome dialog will be displayed on the sc
 ![welcome image](../wiki/Images/welcomEmpty.png)<br></br>
 *Figure 2: MOG welcome dialog*
 
+## 2.5 Run MetaOmGraph by providing more memory(RAM)
+With large data sets, more memory is needed for a few operations like PCA, t-SNE e.t.c, it is advised to run the MOG with more memory. This can be done either by running the command or by using the poweshell script provided along with the jar file.
 
-## 2.5 Troubleshooting
+### 2.5.1 Command line:
 
-### 2.5.1 Cannot Start MOG on a MAC
-Multiple conflicting Java versions on a MAC can create errors when starting MOG. To resolve this, you may need to remove all but the most recent Java versions.  Follow the below steps:
+1. Open command prompt in windows and terminal in MAC.
+2. Navigate to the MOG directory in the command prompt/terminal using "cd" command or Copy the mog folder to the known location/directory and use "cd" to point the command line/terminal to the MOG jar file location/directory.
+3. Run the command: **java -Xms4g -Xmx6g -jar mog-1.8.2.jar**
+
+mog-1.8.2.jar is the mog file, If you changed the file to a different name, give that file name instead of this.
+-Xms4g -Xmx6g: -Xms sets the initial memory and -Xmx sets the maximum memory.
+4g represents 4 GB of initial memory, 6g represents 6 GB of maximum memory.
+
+### 2.5.2 Powershell script
+
+### Prerequisite
++ Powershell :  Powershell is required to use this approach. Download the powershell using the below provided links
+  + Windows: https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.1#msi
+  + Mac: https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-macos?view=powershell-7.1#installation-of-latest-stable-release-via-homebrew-on-macos-1013-or-higher  (recommended to use the homebrew i.e. brew install --cask powershell)
+  + Linux: https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux?view=powershell-7.1
+
+#### 2.5.2.1 Windows OS
+Once the powershell is installed, double click on the "Mog_RunProvidingMoreMemory.ps1" file. It will prompt to enter the minimum and maximum memory(RAM) that you want to provide to MOG and MOG will start.
+
+#### 2.5.2.2 Mac OS
+Verify that the powershell is installed correctly or not by typing **"pwsh"** in the terminal. If it is installed properly, you can find "*PS*" prepended to the line in the terminal like : *PS /Users/xxxxx*. Now, navigate to the MOG directory in the terminal using "cd" command or Copy the mog folder to the known location/directory and use "cd" to point the command line/terminal to the MOG jar file location/directory. Once you are in the mog folder, type "Mog_RunProvidingMoreMemory.ps1" in the terminal and it will prompt to enter the minimum and maximum memory(RAM) that you want to provide to MOG and MOG will start.
+
+## 2.6 Trobleshooting
+
+### 2.6.1 Cannot Start MOG on MAC
+Multiple conflicting Java versions in MAC can create errors in starting MOG. To resolve this, follow the below steps:
 
 1. Open the terminal window (Press 'cmd' + 'space' to open spotlight search and type terminal, and press 'enter')
 2. Copy paste the below commands in the terminal to remove all the Java versions:
@@ -48,17 +74,3 @@ Multiple conflicting Java versions on a MAC can create errors when starting MOG.
 3. Go to https://java.com/en/ to download and install Java.
 4. MOG should now start without any problems.
 
-### 2.5.2 "Not enough Memory" error when using MOG:
-With large data sets, much memory is needed for a few operations such as PCA and t-SNE.  To increase the memory, run the MOG from the command line (in Windows) and the terminal (in MAC) using the command:
-
-1. Open command prompt in Windows and terminal in MAC.
-2. Point to the directory where MOG is present in the command prompt/terminal
-3. Run the command: **java -Xms4g -Xmx6g -jar mog-1.8.2.jar**
-
-mog-1.8.2.jar is the current default MOG file name; if you changed the file name, give that file name instead.
-
-In the term "  -Xms4g -Xmx6g ": -Xms sets the initial memory and -Xmx sets the maximum memory.
-4g represents 4 GB of initial memory; 6g represents 6 GB  maximum memory. 
-We recommend xxxxx
-
-@Sumanth Reddy  how much memory do you recommend? is it " -Xms4g -Xmx6g "
